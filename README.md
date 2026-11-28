@@ -9,7 +9,7 @@ A zero-bloat Python CLI and Jupyter toolkit (`numpy` + `pandas` only) for rigoro
 
 ---
 
-## Publication Figures (`figures.py`)
+## Publication Figures
 
 ### Figure 1: Cross-Architecture Performance Portability Cascade, Efficiency Matrix & Scope Ablation
 ![Figure 1: Cross-Architecture Performance Portability Overview](figures/fig1_portability_overview.svg)
@@ -28,7 +28,6 @@ A zero-bloat Python CLI and Jupyter toolkit (`numpy` + `pandas` only) for rigoro
 .
 ├── analysis.py                     # CLI & module for cross-device Performance Portability (PP)
 ├── campaign_audit.py               # CLI & module for portable-cpp-v1 provenance audit & MPI scaling
-├── figures.py                      # Matplotlib vector PDF/SVG/PNG figure generator (Elsevier/IEEE style)
 ├── figures/                        # Vector PDF, SVG, and 300-DPI PNG composite paper figures
 ├── notebook.ipynb                  # End-to-end Jupyter notebook running both workflows
 ├── benchmarks_all_fields.csv       # 1,460-row multi-CPU/GPU CSV dataset covering all 10 PP fields
@@ -36,7 +35,7 @@ A zero-bloat Python CLI and Jupyter toolkit (`numpy` + `pandas` only) for rigoro
 ├── schema/
 │   ├── campaign_config.json        # portable-cpp-v1 experimental protocol & sampling rules
 │   └── results.schema.json         # JSON Schema (2020-12) for process-level benchmark records
-├── requirements.txt                # Dependencies: numpy, pandas, matplotlib
+├── requirements.txt                # Minimal dependencies: numpy, pandas
 └── ABOUT.md                        # Detailed metric definitions, validation rules, and limits
 ```
 

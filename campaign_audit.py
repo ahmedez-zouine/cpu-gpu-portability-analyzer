@@ -869,12 +869,9 @@ def audit_campaign(
     pd.DataFrame(scaling_rows).to_csv(os.path.join(outdir, "scaling_curves.csv"), index=False)
     with open(os.path.join(outdir, "import_report.json"), "w", encoding="utf-8") as rf:
         json.dump(report, rf, indent=2)
-    if write_svg and (scaling_rows or comparison_rows):
-        from figures import save_campaign_run_figure
-        save_campaign_run_figure(outdir)
-        if scaling_rows:
-            with open(os.path.join(outdir, "campaign_scaling.svg"), "w", encoding="utf-8") as sf:
-                sf.write(render_scaling_svg(scaling_rows, source))
+    if write_svg and scaling_rows:
+        with open(os.path.join(outdir, "campaign_scaling.svg"), "w", encoding="utf-8") as sf:
+            sf.write(render_scaling_svg(scaling_rows, source))
 
     return report
 

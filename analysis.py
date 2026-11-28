@@ -612,8 +612,6 @@ def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
         pd.DataFrame(device_rows).to_csv(os.path.join(outdir, "device_efficiency.csv"), index=False)
         pd.DataFrame(cell_rows).to_csv(os.path.join(outdir, "workload_measurements.csv"), index=False)
         if write_svg:
-            from figures import save_pp_run_figure
-            save_pp_run_figure(result, outdir)
             with open(os.path.join(outdir, "relative_efficiency.svg"), "w", encoding="utf-8") as sf:
                 sf.write(render_svg(result, "heatmap"))
             with open(os.path.join(outdir, "portability_ranking.svg"), "w", encoding="utf-8") as sf:
