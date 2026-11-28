@@ -1,0 +1,1461 @@
+implementation,programming_model,kernel,device,problem_size,precision,runtime_ms,status,repeat,workload
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.5779,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.1532,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.1543,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.4610,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.2504,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp64,28.3840,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp64,29.0061,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp64,28.1120,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp64,27.5594,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,1048576,fp64,29.6740,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp32,232.9050,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp32,240.7510,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp32,224.9261,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp32,236.6718,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp32,229.1177,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp64,396.1824,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp64,404.1064,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp64,397.0433,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp64,394.1686,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,AMD EPYC 9654 CPU,16777216,fp64,402.7044,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,20.5878,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,21.3716,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,20.5314,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,21.5417,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,20.3396,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,37.4144,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,36.0937,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,35.9788,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,36.4883,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,36.4162,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,290.8934,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,303.6829,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,310.6569,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,301.9720,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,304.4709,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,494.4651,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,492.8518,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,508.8169,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,497.7654,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,502.9527,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.1263,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,8.9255,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,8.8960,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,8.9399,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.4292,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,15.7888,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,15.3349,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,15.7775,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,15.4314,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,15.6461,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,131.8302,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,131.1162,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,128.3444,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,129.5425,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,127.6029,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,227.1647,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,217.3699,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,209.9762,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,220.6279,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,224.4769,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,25.8376,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,27.4190,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,26.6315,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,25.9211,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,26.0682,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,46.1037,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,46.1839,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,44.8628,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,45.6784,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,45.9579,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,374.9540,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,382.4228,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,364.6427,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,366.0393,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,382.2314,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,629.6772,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,650.3568,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,658.9556,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,659.7709,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,652.1650,ok,5,host-transfer-included
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,13.3407,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.6814,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,13.0790,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,13.0151,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,13.3904,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,23.4145,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,23.5337,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.9553,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.8132,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,22.3370,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,184.0475,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,182.0204,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,185.7657,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,182.3715,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,181.1496,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,326.1570,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,317.5425,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,335.2961,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,317.9669,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,324.0142,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.9799,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.6988,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.3703,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.7101,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.5753,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.4077,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.8317,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.9346,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.3470,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.1790,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,240.6461,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,234.8517,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,231.8588,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,238.2052,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,248.0202,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,418.6099,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,407.4941,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,397.8405,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,409.1084,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,405.0536,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.5023,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.4171,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.0139,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.1920,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.5267,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,12.7025,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,12.4824,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,12.6032,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,12.4423,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,12.7799,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,101.0412,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,100.8903,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,103.9899,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,102.7349,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,104.9492,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,173.4977,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,171.1077,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,175.9226,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,178.9041,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,179.7286,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,20.4965,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,21.1585,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,20.9745,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,21.7264,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,20.5638,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,36.2764,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,33.5378,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,36.6198,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,37.6894,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,35.8861,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,306.7571,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,300.4747,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,298.0059,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,297.9589,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,305.1138,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,532.9424,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,547.5366,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,500.6945,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,499.6129,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,517.6287,ok,5,host-transfer-included
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3747,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3635,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3302,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3918,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3867,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.4406,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.3115,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.3413,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.4100,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.3803,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,19.8813,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,19.7126,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,19.1470,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,19.3234,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,19.1300,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,33.5283,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,32.9316,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,33.7646,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,33.8240,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,33.0325,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7133,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7959,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7914,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7441,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7976,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,3.0573,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,3.0602,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,3.0352,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.9489,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.9992,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,24.6708,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,24.7285,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,24.4123,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,25.2489,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,25.0006,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,41.7896,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,43.3951,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,43.7062,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,43.2586,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,45.0190,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7854,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7477,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7849,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7871,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7852,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2587,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.3289,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2595,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2880,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.3167,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.8271,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.6182,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.7986,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.8164,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.8336,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,19.4319,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,18.1444,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,18.0824,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,18.2178,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,18.6739,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.2711,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.2309,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.1789,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.1513,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.1907,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.8009,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.7765,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.8047,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.7759,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.7421,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,30.7244,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,31.1382,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,32.0354,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,31.0672,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,30.5090,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,53.9831,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,52.6858,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,55.1795,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,56.8004,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,54.4856,ok,5,host-transfer-included
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1555,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1847,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1771,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.2085,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.2269,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0853,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0953,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0470,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0335,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0624,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp32,16.8757,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp32,16.3387,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp32,16.4806,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.0816,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.1500,ok,5,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp64,28.3761,ok,1,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp64,28.6347,ok,2,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp64,30.1798,ok,3,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp64,29.1998,ok,4,device-resident
+portable_kokkos,Kokkos,GEMM,AMD Instinct MI300X GPU,16777216,fp64,28.5761,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.5544,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.5252,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.4620,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.5240,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.5147,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.5083,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.5926,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.6000,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.6291,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.6556,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,21.5485,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,21.2085,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,21.1054,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,22.2732,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,21.2152,ok,5,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,36.5755,ok,1,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,36.0958,ok,2,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,36.6979,ok,3,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,36.5637,ok,4,device-resident
+portable_kokkos,Kokkos,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,38.4628,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6628,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6342,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6584,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6862,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6249,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1331,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1129,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1364,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1167,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1091,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.4614,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.2812,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.3623,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.0733,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.0969,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,15.8314,ok,1,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.0149,ok,2,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.1969,ok,3,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.1604,ok,4,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,15.8776,ok,5,device-resident
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.9368,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.9586,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.8837,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.8781,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.9317,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.3613,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.2858,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.2718,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.4575,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.3873,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,26.0052,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,26.5023,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,27.9509,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,27.4034,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,27.8105,ok,5,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,46.3102,ok,1,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,45.8589,ok,2,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,46.4551,ok,3,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,47.7523,ok,4,host-transfer-included
+portable_kokkos,Kokkos,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,47.6328,ok,5,host-transfer-included
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.6406,ok,1,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.7888,ok,2,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.3831,ok,3,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.9731,ok,4,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp32,16.7887,ok,5,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp64,27.3418,ok,1,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp64,28.8978,ok,2,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp64,28.1544,ok,3,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp64,27.1266,ok,4,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,1048576,fp64,27.8544,ok,5,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp32,231.8129,ok,1,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp32,239.1010,ok,2,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp32,233.1440,ok,3,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp32,228.4610,ok,4,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp32,231.2001,ok,5,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp64,402.2925,ok,1,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp64,394.4218,ok,2,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp64,396.5164,ok,3,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp64,401.0936,ok,4,device-resident
+portable_raja,RAJA,GEMM,AMD EPYC 9654 CPU,16777216,fp64,416.1548,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,22.3758,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,22.9026,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,23.3015,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,22.7651,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,22.8014,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,41.6189,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,38.7376,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,40.2930,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,39.6015,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,38.6761,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,324.6964,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,322.0741,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,327.2234,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,319.6847,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,333.1688,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,549.5422,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,569.8579,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,567.7523,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,558.0165,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,570.8934,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.5812,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.8392,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.5353,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.5769,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.8285,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,15.7888,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,16.0433,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,16.2840,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,16.5876,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,16.6345,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,137.4181,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,131.5972,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,129.4021,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,134.1981,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,142.2201,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,225.9253,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,228.0474,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,232.3545,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,240.2436,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,242.7203,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,27.0977,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,27.0574,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,28.2805,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,27.4665,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,27.8020,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,48.4323,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,48.4812,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,47.4814,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,45.9816,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,47.7479,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,394.6629,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,393.3619,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,414.1975,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,391.2913,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,385.1588,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,703.0462,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,669.5923,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,685.8363,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,679.5985,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,693.1870,ok,5,host-transfer-included
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.7984,ok,1,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,13.0922,ok,2,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.9401,ok,3,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.8214,ok,4,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.9800,ok,5,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,22.2561,ok,1,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,22.7416,ok,2,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,22.7113,ok,3,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.9593,ok,4,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,22.3660,ok,5,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,191.9977,ok,1,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,188.7139,ok,2,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,184.7254,ok,3,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,189.3894,ok,4,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,186.9615,ok,5,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,326.5595,ok,1,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,343.4281,ok,2,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,327.2879,ok,3,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,321.1050,ok,4,device-resident
+portable_raja,RAJA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,313.8689,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,17.9344,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,18.6496,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,19.0041,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,18.8864,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,18.5144,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,31.7179,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,31.5028,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,31.4437,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,31.2951,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,31.3717,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,255.5022,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,256.2323,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,260.9881,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,258.4766,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,260.7300,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,465.5029,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,445.3663,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,457.5484,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,444.9860,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,447.6250,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.7002,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.6482,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.5492,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.5557,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.6821,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,12.3113,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,13.1078,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,13.2146,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,13.1755,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,13.4990,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,106.9607,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,109.1065,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,109.2785,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,108.9484,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,110.2735,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,191.5994,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,189.9177,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,187.9051,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,186.3918,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,190.1756,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,22.2301,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,22.9703,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,22.3792,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,21.8473,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,22.0149,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,38.6593,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,39.0397,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,37.5429,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,37.6679,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,39.3377,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,310.1516,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,323.4466,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,329.4744,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,327.7292,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,317.4669,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,562.2467,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,541.7388,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,527.8678,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,540.4164,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,547.3063,ok,5,host-transfer-included
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.1808,ok,1,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.2483,ok,2,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.1852,ok,3,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.2065,ok,4,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.2129,ok,5,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.1072,ok,1,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.0832,ok,2,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.1534,ok,3,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.1408,ok,4,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.1300,ok,5,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,17.4147,ok,1,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,17.6864,ok,2,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,16.4524,ok,3,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,17.7598,ok,4,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,17.3339,ok,5,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,29.8193,ok,1,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,30.7338,ok,2,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,29.5216,ok,3,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,30.5403,ok,4,device-resident
+portable_raja,RAJA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,29.1847,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.6742,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7115,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.6918,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7355,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7157,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.9527,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,3.0839,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.9736,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.9559,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.9580,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,24.8785,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,23.8104,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,24.4434,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,24.6533,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,24.1859,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,42.7869,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,42.5414,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,44.6304,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,42.4866,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,42.2219,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7260,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7002,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7416,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7063,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7090,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1796,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2428,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2041,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2787,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2192,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.2068,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,9.8938,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.3150,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.3087,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,9.9445,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,17.6510,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,17.4385,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,18.0289,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,17.9526,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,17.5666,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.1411,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.0333,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.9806,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.0963,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.0309,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.4926,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.6059,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.6431,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.4824,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.6184,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,29.6453,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,28.9685,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,29.4149,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,29.3419,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,28.6019,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,52.0578,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,50.9393,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,48.4982,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,51.8830,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,50.1197,ok,5,host-transfer-included
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1788,ok,1,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1632,ok,2,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.2618,ok,3,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1835,ok,4,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1918,ok,5,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp64,1.9685,ok,1,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0445,ok,2,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0511,ok,3,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0227,ok,4,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0258,ok,5,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp32,16.5536,ok,1,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.0762,ok,2,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp32,16.5936,ok,3,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.5224,ok,4,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.2637,ok,5,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp64,27.7918,ok,1,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp64,27.8978,ok,2,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp64,28.7314,ok,3,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp64,29.7407,ok,4,device-resident
+portable_raja,RAJA,GEMM,AMD Instinct MI300X GPU,16777216,fp64,28.5573,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.6896,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.6600,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.7014,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.6649,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.6422,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.8598,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.9123,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.8373,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.9923,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.9133,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,23.4346,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,24.1796,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,23.9159,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,23.7235,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,24.0882,ok,5,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,41.5807,ok,1,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,42.9527,ok,2,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,39.2586,ok,3,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,42.0265,ok,4,device-resident
+portable_raja,RAJA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,40.8048,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6927,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.7068,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6797,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6725,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.7171,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.2275,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.2004,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.2512,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1286,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.2028,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.5822,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.7747,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,10.2466,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,10.2542,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.4717,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,17.4147,ok,1,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,17.3899,ok,2,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,17.2703,ok,3,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,17.4242,ok,4,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.3331,ok,5,device-resident
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,2.0312,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,2.0384,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,2.0230,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,2.0214,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.9519,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.3657,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.3429,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.4051,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.2816,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.4376,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,28.3604,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,28.8721,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,28.2023,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,28.7556,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,30.1120,ok,5,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,46.9852,ok,1,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,49.4964,ok,2,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,50.4756,ok,3,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,51.4607,ok,4,host-transfer-included
+portable_raja,RAJA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,49.1254,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp32,17.3650,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp32,17.9924,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp32,17.6718,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp32,17.9721,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp32,17.7599,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp64,30.9240,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp64,30.3952,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp64,29.7179,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp64,29.8649,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,1048576,fp64,30.7268,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp32,254.8169,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp32,246.8133,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp32,242.1770,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp32,253.3168,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp32,256.6611,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp64,418.8564,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp64,414.7638,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp64,428.8067,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp64,436.6475,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD EPYC 9654 CPU,16777216,fp64,417.8575,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,23.9510,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,23.7973,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,23.2062,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,23.3026,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,23.4018,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,41.2700,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,39.7453,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,41.1127,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,39.9196,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,39.7936,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,329.6448,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,335.3120,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,326.9889,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,342.0389,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,325.9553,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,562.3619,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,571.1836,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,592.5316,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,575.1005,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,571.8589,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.6249,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.9348,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.6463,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.4228,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,9.7333,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,17.1219,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,17.0525,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,16.5911,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,16.6425,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,16.9024,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,139.2014,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,139.0880,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,136.6704,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,143.9276,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,133.4946,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,244.5515,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,233.7201,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,232.4684,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,226.0773,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,243.5830,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,28.9156,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,28.1700,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,28.6701,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,28.1182,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,28.2576,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,45.9353,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,48.7928,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,48.1649,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,48.4795,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,48.0774,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,404.6355,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,402.4128,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,393.9929,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,404.8819,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,400.8607,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,695.2364,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,671.0918,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,720.3692,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,682.7165,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,687.5395,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.6566,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.6002,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.5505,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.8288,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,13.3187,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.3117,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.9081,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.6733,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.5348,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,20.9689,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,173.4721,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,177.6033,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,173.1175,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,178.7287,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,184.2630,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,310.0104,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,303.7496,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,312.8955,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,309.2205,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,312.5691,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.6166,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,17.0472,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,17.0356,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.3787,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.7697,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.4869,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,29.8361,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,29.0399,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,29.0664,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.6134,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,238.6210,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,243.3670,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,240.4488,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,234.4079,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,237.9177,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,421.9837,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,399.4535,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,421.5951,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,421.9134,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,408.6966,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.2041,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,6.9712,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.1476,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,6.6895,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,7.1682,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,11.8807,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,12.1292,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,11.8399,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,11.9765,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,12.3627,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,100.4290,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,96.8352,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,103.8307,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,99.9938,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,97.4018,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,173.6893,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,170.8685,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,176.4289,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,172.3065,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,169.3161,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,19.6338,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,19.5998,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,20.2969,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,20.8935,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,20.2519,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,36.7354,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,34.1109,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,35.2607,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,35.9023,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,35.7930,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,299.4683,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,289.2771,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,297.9091,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,293.6857,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,291.6308,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,505.4557,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,501.6285,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,513.6290,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,500.7370,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,505.7020,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3242,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3771,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3298,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3733,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.3495,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.3482,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.3893,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.3558,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.2625,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.3511,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,18.9837,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,19.1489,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,19.6090,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,19.3509,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,19.3308,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,33.0052,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,33.4834,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,31.3457,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,32.3122,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,33.4738,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7972,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7567,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7759,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7053,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7975,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.9294,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,3.0453,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,3.0698,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,3.0802,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,3.0294,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,25.6227,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,25.8694,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,25.1705,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,25.7726,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,25.0539,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,44.2873,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,44.6595,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,43.8297,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,44.1228,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,43.6799,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7634,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7306,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7417,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7904,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.7587,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2753,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2599,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.3003,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2795,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.2966,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.6563,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.4038,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.5121,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.8293,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,10.8039,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,17.5143,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,18.1164,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,18.5822,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,18.7506,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,18.1994,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.1545,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.1627,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.1798,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.2447,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.1492,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.6894,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.6693,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.6797,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.8331,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.6987,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,29.8282,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,31.4940,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,30.9697,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,31.1757,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,30.4301,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,53.2303,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,51.4691,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,53.1611,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,54.7371,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,51.8376,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.2270,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.2738,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.2339,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.2312,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.2120,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.1096,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.1523,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0997,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0362,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.2233,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.1215,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.4054,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.8439,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.6764,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp32,17.1623,ok,5,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp64,30.7416,ok,1,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp64,29.6965,ok,2,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp64,29.1170,ok,3,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp64,31.3273,ok,4,device-resident
+oneapi_dpcpp,SYCL,GEMM,AMD Instinct MI300X GPU,16777216,fp64,30.3482,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.6465,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.6411,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.5879,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.6469,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.6846,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.8217,ok,1,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.7975,ok,2,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.9154,ok,3,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.7493,ok,4,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.7813,ok,5,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,,not_run,,device-resident
+oneapi_dpcpp,SYCL,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,,not_run,,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6651,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6949,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6947,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6986,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6850,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.2482,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1782,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1497,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1924,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1521,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.2043,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,10.2239,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.3220,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.7009,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,9.7643,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.6534,ok,1,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.7213,ok,2,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.3700,ok,3,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.6899,ok,4,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.7840,ok,5,device-resident
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,2.0251,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,2.0245,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.9556,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.9734,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,2.0337,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.2292,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.4473,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.4198,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.3802,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.3649,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,28.5803,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,28.2013,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,28.2521,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,27.0310,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,28.4906,ok,5,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,49.4480,ok,1,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,48.9115,ok,2,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,49.5516,ok,3,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,49.9948,ok,4,host-transfer-included
+oneapi_dpcpp,SYCL,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,48.3214,ok,5,host-transfer-included
+triton_autotune,Triton,GEMM,AMD EPYC 9654 CPU,1048576,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,GEMM,AMD EPYC 9654 CPU,1048576,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,GEMM,AMD EPYC 9654 CPU,16777216,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,GEMM,AMD EPYC 9654 CPU,16777216,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,,unsupported,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,,unsupported,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,,unsupported,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,,unsupported,1,host-transfer-included
+triton_autotune,Triton,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,,unsupported,1,device-resident
+triton_autotune,Triton,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,,unsupported,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,,unsupported,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,,unsupported,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,,unsupported,1,host-transfer-included
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.1326,ok,1,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.1337,ok,2,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.1735,ok,3,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.1769,ok,4,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.1455,ok,5,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.1007,ok,1,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.0850,ok,2,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.1786,ok,3,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.0822,ok,4,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.0594,ok,5,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,16.1676,ok,1,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,16.1180,ok,2,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,15.6757,ok,3,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,16.5328,ok,4,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,16.4342,ok,5,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,31.2722,ok,1,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,29.3551,ok,2,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,31.1130,ok,3,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,29.9477,ok,4,device-resident
+triton_autotune,Triton,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,30.9735,ok,5,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.5055,ok,1,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.5194,ok,2,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.5442,ok,3,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.5026,ok,4,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.5680,ok,5,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.6754,ok,1,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.7307,ok,2,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.8003,ok,3,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.9274,ok,4,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.7814,ok,5,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,21.1735,ok,1,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,22.1670,ok,2,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,21.9888,ok,3,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,21.8571,ok,4,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,21.2390,ok,5,device-resident
+triton_autotune,Triton,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,,oom,1,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6799,ok,1,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6504,ok,2,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6500,ok,3,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6474,ok,4,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6343,ok,5,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1593,ok,1,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1985,ok,2,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1786,ok,3,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1496,ok,4,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1669,ok,5,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,8.9737,ok,1,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,8.9267,ok,2,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,8.7986,ok,3,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,9.2052,ok,4,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,8.9028,ok,5,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,15.8531,ok,1,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,17.0221,ok,2,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,16.7889,ok,3,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,16.1957,ok,4,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,16.4930,ok,5,device-resident
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.8818,ok,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.8608,ok,2,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.8472,ok,3,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.7934,ok,4,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.8066,ok,5,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.4241,ok,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.2872,ok,2,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.3819,ok,3,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.3572,ok,4,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.4097,ok,5,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,26.5459,ok,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,26.2968,ok,2,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,26.0694,ok,3,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,26.8977,ok,4,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,26.6390,ok,5,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,47.6384,ok,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,50.1059,ok,2,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,47.9214,ok,3,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,48.1590,ok,4,host-transfer-included
+triton_autotune,Triton,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,46.1796,ok,5,host-transfer-included
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1048,ok,1,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1114,ok,2,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.0886,ok,3,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.0743,ok,4,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp32,1.1290,ok,5,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0169,ok,1,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp64,1.9378,ok,2,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp64,1.9582,ok,3,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp64,1.9653,ok,4,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,1048576,fp64,2.0132,ok,5,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp32,14.8836,ok,1,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp32,15.1742,ok,2,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp32,15.3990,ok,3,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp32,15.3641,ok,4,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp32,15.6438,ok,5,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp64,28.9124,ok,1,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp64,27.0363,ok,2,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp64,29.3311,ok,3,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp64,28.7751,ok,4,device-resident
+triton_autotune,Triton,GEMM,AMD Instinct MI300X GPU,16777216,fp64,28.8733,ok,5,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.5123,ok,1,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.4409,ok,2,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.4400,ok,3,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.4571,ok,4,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,1.4791,ok,5,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.7202,ok,1,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.6581,ok,2,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.6783,ok,3,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.7391,ok,4,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,2.5647,ok,5,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,20.9315,ok,1,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,20.5716,ok,2,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,21.0527,ok,3,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,20.4635,ok,4,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,20.5689,ok,5,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,36.8947,ok,1,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,37.3358,ok,2,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,38.3491,ok,3,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,36.9042,ok,4,device-resident
+triton_autotune,Triton,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,37.6767,ok,5,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6051,ok,1,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6049,ok,2,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6180,ok,3,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6168,ok,4,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,0.6012,ok,5,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.0932,ok,1,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1136,ok,2,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.0844,ok,3,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1058,ok,4,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,1.1104,ok,5,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,8.5965,ok,1,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,8.1951,ok,2,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,8.9977,ok,3,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,8.3946,ok,4,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,8.6512,ok,5,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,16.5220,ok,1,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,15.2593,ok,2,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,15.8767,ok,3,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,15.4472,ok,4,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,15.3258,ok,5,device-resident
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.7784,ok,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.6902,ok,2,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.7856,ok,3,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.8122,ok,4,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,1.7533,ok,5,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.3311,ok,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.2614,ok,2,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.2109,ok,3,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.1337,ok,4,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,3.1730,ok,5,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,25.5660,ok,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,23.7419,ok,2,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,24.6174,ok,3,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,25.3698,ok,4,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,24.5651,ok,5,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,47.0343,ok,1,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,45.7811,ok,2,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,45.1882,ok,3,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,47.2814,ok,4,host-transfer-included
+triton_autotune,Triton,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,,timeout,5,host-transfer-included
+cublas_custom,CUDA,GEMM,AMD EPYC 9654 CPU,1048576,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,GEMM,AMD EPYC 9654 CPU,1048576,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,GEMM,AMD EPYC 9654 CPU,16777216,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,GEMM,AMD EPYC 9654 CPU,16777216,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.1443,ok,1,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.2240,ok,2,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.2377,ok,3,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.2101,ok,4,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,1.1815,ok,5,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.0640,ok,1,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.1522,ok,2,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.1260,ok,3,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.0013,ok,4,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,2.0097,ok,5,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,16.4230,ok,1,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,16.9603,ok,2,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,17.7235,ok,3,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,16.7751,ok,4,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,16.5893,ok,5,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,29.6749,ok,1,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,29.1654,ok,2,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,29.0341,ok,3,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,28.7072,ok,4,device-resident
+cublas_custom,CUDA,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,28.7959,ok,5,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.5905,ok,1,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.5920,ok,2,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.6752,ok,3,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.5831,ok,4,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,1.6335,ok,5,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.7892,ok,1,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.7334,ok,2,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.8235,ok,3,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.7797,ok,4,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,2.8692,ok,5,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,22.3836,ok,1,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,22.8486,ok,2,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,23.1367,ok,3,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,23.4519,ok,4,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,22.6994,ok,5,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,38.1181,ok,1,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,39.4464,ok,2,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,39.3940,ok,3,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,37.9673,ok,4,device-resident
+cublas_custom,CUDA,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,40.5169,ok,5,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6384,ok,1,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6676,ok,2,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6848,ok,3,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6863,ok,4,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,0.6518,ok,5,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1183,ok,1,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1547,ok,2,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1225,ok,3,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1495,ok,4,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,1.1073,ok,5,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,9.3566,ok,1,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,9.2591,ok,2,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,9.5249,ok,3,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,9.3448,ok,4,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,9.4768,ok,5,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,16.1474,ok,1,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,16.2205,ok,2,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,15.8083,ok,3,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,16.3917,ok,4,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,16.1582,ok,5,device-resident
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.9602,ok,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.9111,ok,2,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.9611,ok,3,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,2.0054,ok,4,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,1.9389,ok,5,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.2955,ok,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.3088,ok,2,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.3710,ok,3,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.3727,ok,4,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,3.2716,ok,5,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,27.1544,ok,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,28.0094,ok,2,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,27.8473,ok,3,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,27.2395,ok,4,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,26.5561,ok,5,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,46.9201,ok,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,45.5644,ok,2,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,47.6426,ok,3,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,47.9453,ok,4,host-transfer-included
+cublas_custom,CUDA,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,48.7626,ok,5,host-transfer-included
+cublas_custom,CUDA,GEMM,AMD Instinct MI300X GPU,1048576,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,GEMM,AMD Instinct MI300X GPU,1048576,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,GEMM,AMD Instinct MI300X GPU,16777216,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,GEMM,AMD Instinct MI300X GPU,16777216,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,,unsupported,1,device-resident
+cublas_custom,CUDA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,,unsupported,1,host-transfer-included
+cublas_custom,CUDA,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,,unsupported,1,host-transfer-included
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp32,15.1842,ok,1,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp32,15.4344,ok,2,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp32,15.5992,ok,3,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp32,14.5607,ok,4,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp32,15.5912,ok,5,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp64,27.0760,ok,1,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp64,26.5087,ok,2,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp64,25.5950,ok,3,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp64,27.0462,ok,4,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,1048576,fp64,25.5475,ok,5,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp32,210.1561,ok,1,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp32,208.6190,ok,2,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp32,221.6346,ok,3,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp32,208.2469,ok,4,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp32,216.5602,ok,5,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp64,368.3045,ok,1,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp64,369.4039,ok,2,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp64,380.6462,ok,3,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp64,367.3474,ok,4,device-resident
+avx512_omp,OpenMP,GEMM,AMD EPYC 9654 CPU,16777216,fp64,376.0644,ok,5,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,19.7198,ok,1,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,19.3549,ok,2,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,20.3605,ok,3,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,19.9004,ok,4,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp32,21.0045,ok,5,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,35.4514,ok,1,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,36.1862,ok,2,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,34.7121,ok,3,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,35.1504,ok,4,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,1048576,fp64,34.2624,ok,5,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,282.0379,ok,1,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,287.3295,ok,2,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,280.9697,ok,3,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,290.7716,ok,4,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp32,285.1204,ok,5,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,491.9017,ok,1,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,485.0944,ok,2,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,480.8250,ok,3,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,483.8643,ok,4,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD EPYC 9654 CPU,16777216,fp64,501.6255,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,8.7260,ok,1,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,8.5135,ok,2,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,8.5009,ok,3,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,8.6529,ok,4,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,8.4369,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,14.3079,ok,1,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,14.5651,ok,2,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,14.4287,ok,3,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,14.5131,ok,4,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,14.3600,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,117.0138,ok,1,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,119.2934,ok,2,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,116.7036,ok,3,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,117.5252,ok,4,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,121.0452,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,203.7998,ok,1,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,202.4898,ok,2,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,201.3224,ok,3,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,209.2650,ok,4,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,206.7484,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,24.2823,ok,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,23.9022,ok,2,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,23.5263,ok,3,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,23.6926,ok,4,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp32,23.9215,ok,5,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,42.0419,ok,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,41.4239,ok,2,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,41.7078,ok,3,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,43.7279,ok,4,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,1048576,fp64,41.4128,ok,5,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,351.8779,ok,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,352.0535,ok,2,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,350.5555,ok,3,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,354.2798,ok,4,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp32,346.1290,ok,5,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,626.0049,ok,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,617.9047,ok,2,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,588.9271,ok,3,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,595.1022,ok,4,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD EPYC 9654 CPU,16777216,fp64,607.2089,ok,5,host-transfer-included
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.2111,ok,1,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.4493,ok,2,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.4287,ok,3,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.9820,ok,4,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp32,12.3514,ok,5,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.2720,ok,1,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.3298,ok,2,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.1339,ok,3,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.1534,ok,4,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,1048576,fp64,21.3344,ok,5,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,172.2249,ok,1,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,176.5263,ok,2,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,173.9183,ok,3,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,181.8699,ok,4,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp32,176.3413,ok,5,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,291.8191,ok,1,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,309.9945,ok,2,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,301.9252,ok,3,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,308.6462,ok,4,device-resident
+avx512_omp,OpenMP,GEMM,Intel Xeon Max 9480 CPU,16777216,fp64,307.2247,ok,5,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.9169,ok,1,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.2223,ok,2,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.8859,ok,3,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.5832,ok,4,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp32,16.0683,ok,5,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.3867,ok,1,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.0164,ok,2,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,28.4939,ok,3,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,27.7529,ok,4,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,1048576,fp64,27.9948,ok,5,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,237.6807,ok,1,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,225.3728,ok,2,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,227.1850,ok,3,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,233.8046,ok,4,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp32,232.8964,ok,5,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,408.7336,ok,1,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,393.7993,ok,2,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,416.1923,ok,3,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,392.8360,ok,4,device-resident
+avx512_omp,OpenMP,Stencil3D,Intel Xeon Max 9480 CPU,16777216,fp64,407.1395,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,6.4652,ok,1,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,6.8170,ok,2,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,6.8092,ok,3,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,6.7302,ok,4,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,6.9111,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,11.9065,ok,1,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,11.6572,ok,2,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,12.0407,ok,3,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,11.7502,ok,4,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,11.7338,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,98.6256,ok,1,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,95.4349,ok,2,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,96.5864,ok,3,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,95.3796,ok,4,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,100.5308,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,163.4732,ok,1,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,164.6883,ok,2,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,171.2118,ok,3,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,166.0917,ok,4,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,164.2750,ok,5,device-resident
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,19.2468,ok,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,20.5282,ok,2,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,20.0197,ok,3,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,19.4460,ok,4,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp32,19.2340,ok,5,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,35.6833,ok,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,33.7072,ok,2,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,32.8326,ok,3,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,32.6129,ok,4,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,1048576,fp64,33.4606,ok,5,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,280.4827,ok,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,282.6302,ok,2,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,279.6329,ok,3,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,277.5593,ok,4,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp32,287.7634,ok,5,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,463.4708,ok,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,491.4683,ok,2,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,493.1808,ok,3,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,491.2460,ok,4,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,Intel Xeon Max 9480 CPU,16777216,fp64,495.5000,ok,5,host-transfer-included
+avx512_omp,OpenMP,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,GEMM,NVIDIA H100 SXM5 GPU,1048576,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,GEMM,NVIDIA H100 SXM5 GPU,16777216,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,Stencil3D,NVIDIA H100 SXM5 GPU,1048576,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,Stencil3D,NVIDIA H100 SXM5 GPU,16777216,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp32,,unsupported,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,NVIDIA H100 SXM5 GPU,1048576,fp64,,unsupported,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp32,,unsupported,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,NVIDIA H100 SXM5 GPU,16777216,fp64,,unsupported,1,host-transfer-included
+avx512_omp,OpenMP,GEMM,AMD Instinct MI300X GPU,1048576,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,GEMM,AMD Instinct MI300X GPU,1048576,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,GEMM,AMD Instinct MI300X GPU,16777216,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,GEMM,AMD Instinct MI300X GPU,16777216,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD Instinct MI300X GPU,1048576,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD Instinct MI300X GPU,1048576,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD Instinct MI300X GPU,16777216,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,Stencil3D,AMD Instinct MI300X GPU,16777216,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,,unsupported,1,device-resident
+avx512_omp,OpenMP,StreamTriad,AMD Instinct MI300X GPU,1048576,fp32,,unsupported,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD Instinct MI300X GPU,1048576,fp64,,unsupported,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD Instinct MI300X GPU,16777216,fp32,,unsupported,1,host-transfer-included
+avx512_omp,OpenMP,StreamTriad,AMD Instinct MI300X GPU,16777216,fp64,,unsupported,1,host-transfer-included

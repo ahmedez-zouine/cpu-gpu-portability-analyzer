@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated analysis outputs
+results/
+campaign-results/
+demo-output/
+*-output/
+local-workspace/
+
+# OS files
+.DS_Store

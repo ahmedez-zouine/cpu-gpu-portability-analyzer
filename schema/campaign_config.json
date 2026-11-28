@@ -1,0 +1,115 @@
+{
+  "campaign_id": "portable-cpp-v1",
+  "status": "design_only_no_benchmark_measurements",
+  "seed": 20261117,
+  "site_roles": [
+    "cpu",
+    "nvidia_gpu",
+    "amd_gpu",
+    "intel_gpu"
+  ],
+  "models": {
+    "cpu": [
+      "kokkos",
+      "raja",
+      "sycl",
+      "openmp_cpu"
+    ],
+    "nvidia_gpu": [
+      "kokkos",
+      "raja",
+      "sycl",
+      "omp_target",
+      "native_cuda"
+    ],
+    "amd_gpu": [
+      "kokkos",
+      "raja",
+      "sycl",
+      "omp_target",
+      "native_hip"
+    ],
+    "intel_gpu": [
+      "kokkos",
+      "raja",
+      "sycl",
+      "omp_target",
+      "native_sycl"
+    ]
+  },
+  "precisions": [
+    "fp32",
+    "fp64"
+  ],
+  "timing_modes": [
+    "resident",
+    "transfer_inclusive"
+  ],
+  "tuning_profiles": [
+    "default",
+    "budgeted"
+  ],
+  "warmup": {
+    "minimum_invocations": 10,
+    "minimum_seconds": 1.0,
+    "maximum_seconds": 30.0,
+    "failure_to_stabilize": "retain_and_flag"
+  },
+  "sampling": {
+    "process_replicates": 5,
+    "samples_per_process": 20,
+    "target_sample_seconds": 0.1,
+    "max_inner_iterations": 1000000,
+    "stencil_inner_iterations": 1,
+    "randomization_seed": 20261117
+  },
+  "tuning": {
+    "max_distinct_configurations": 16,
+    "max_wall_seconds": 1200,
+    "stop": "first_limit_reached",
+    "search_process_replicates": 3,
+    "search_samples_per_process": 5,
+    "fresh_confirmation_required": true
+  },
+  "scaling": {
+    "single_device_sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "distributed_resources": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "ranks_per_node": 1,
+    "devices_per_rank": 1,
+    "mpi_required": true
+  },
+  "math_policy": "strict; no fast-math; uniform FMA policy declared per comparison",
+  "uncertainty": {
+    "confidence": 0.95,
+    "bootstrap_draws": 10000,
+    "resampling_unit": "paired_allocation_blocks",
+    "seed": 20261117
+  },
+  "support_policy": "All model/site combinations are candidates only; explicit site qualification is required.",
+  "primary_thresholds": {
+    "efficiency_floor": 0.8,
+    "harmonic_mean_floor": 0.9,
+    "equivalence_relative_margin": 0.05
+  },
+  "optional_comparators": [
+    "vendor_sparse_library",
+    "vendor_reduction_library"
+  ],
+  "run_matrix_definition": "One row is an experiment setting; each row requires 5 fresh process replicates, each with 20 timed samples. No row is a timing result.",
+  "execution_scope": "Full factorial candidate superset, not a launch recommendation. Freeze a feasibility subset across all compared models before confirmation.",
+  "baseline_ids": {
+    "cpu": "openmp_cpu",
+    "nvidia_gpu": "native_cuda",
+    "amd_gpu": "native_hip",
+    "intel_gpu": "native_sycl"
+  }
+}
