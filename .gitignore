@@ -2,6 +2,7 @@
 .venv/
 venv/
 ENV/
+figures.py
 
 # Python cache
 __pycache__/

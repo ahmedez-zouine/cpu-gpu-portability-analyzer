@@ -9,19 +9,34 @@ A zero-bloat Python CLI and Jupyter toolkit (`numpy` + `pandas` only) for rigoro
 
 ---
 
+## Publication Figures (`figures.py`)
+
+### Figure 1: Cross-Architecture Performance Portability Cascade, Efficiency Matrix & Scope Ablation
+![Figure 1: Cross-Architecture Performance Portability Overview](figures/fig1_portability_overview.svg)
+
+### Figure 2: `portable-cpp-v1` Native-Baseline Qualification & Multi-Node MPI Scaling
+![Figure 2: Campaign Qualification and MPI Scaling](figures/fig2_campaign_mpi_scaling.svg)
+
+### Figure 3: Replicate Runtime Dispersion, PCIe Transfer Penalty & Multi-Axis Portability Profiles
+![Figure 3: Runtime Dispersion, Transfer Penalty, and Portability Radar](figures/fig3_tradeoff_radar_distributions.svg)
+
+---
+
 ## Repository Structure
 
 ```text
 .
 ├── analysis.py                     # CLI & module for cross-device Performance Portability (PP)
 ├── campaign_audit.py               # CLI & module for portable-cpp-v1 provenance audit & MPI scaling
+├── figures.py                      # Matplotlib vector PDF/SVG/PNG figure generator (Elsevier/IEEE style)
+├── figures/                        # Vector PDF, SVG, and 300-DPI PNG composite paper figures
 ├── notebook.ipynb                  # End-to-end Jupyter notebook running both workflows
 ├── benchmarks_all_fields.csv       # 1,460-row multi-CPU/GPU CSV dataset covering all 10 PP fields
 ├── sample_campaign_records.jsonl   # 61-record schema-valid campaign JSONL (single-GPU + MPI strong/weak scaling)
 ├── schema/
 │   ├── campaign_config.json        # portable-cpp-v1 experimental protocol & sampling rules
 │   └── results.schema.json         # JSON Schema (2020-12) for process-level benchmark records
-├── requirements.txt                # Minimal dependencies: numpy, pandas
+├── requirements.txt                # Dependencies: numpy, pandas, matplotlib
 └── ABOUT.md                        # Detailed metric definitions, validation rules, and limits
 ```
 
@@ -89,4 +104,4 @@ Open `notebook.ipynb` in JupyterLab, VS Code, or Google Colab and run all cells 
 | **MPI Strong Efficiency** | $T(1) / (P \cdot T(P))$ | `campaign_audit.py` |
 | **MPI Weak Efficiency** | $T(1) / T(P)$ (constant work per rank) | `campaign_audit.py` |
 
-See `ABOUT.md` for full schema validation rules, missingness semantics, and interpretation limits.
+See [ABOUT.md](ABOUT.md) for full schema validation rules, missingness semantics, and interpretation limits.
