@@ -7,45 +7,6 @@ This repository contains two Python command-line scripts (plus a Jupyter noteboo
 
 > Note: These scripts only analyze timing logs you have already collected. They do not run benchmarks on your hardware or submit cluster jobs.
 
-## How it works
-
-```mermaid
-flowchart LR
-    subgraph Inputs["1. Input logs"]
-        CSV["benchmarks_all_fields.csv (1,460 rows)"]
-        JSONL["sample_campaign_records.jsonl (61 records)"]
-    end
-
-    subgraph Engines["2. Python scripts"]
-        PP["analysis.py (PP scores and missing rules)"]
-        AUD["campaign_audit.py (schema check and MPI scaling)"]
-    end
-
-    subgraph Fig1["Figure 1: Cross-device PP"]
-        F1_1["Fig. 1-1: Platform cascade"]
-        F1_2["Fig. 1-2: Device matrix"]
-        F1_3["Fig. 1-3: Scope comparison"]
-    end
-
-    subgraph Fig2["Figure 2: Campaign and MPI"]
-        F2_1["Fig. 2-1: H100 native ratios"]
-        F2_2["Fig. 2-2: Strong speedup"]
-        F2_3["Fig. 2-3: Parallel efficiency"]
-    end
-
-    subgraph Fig3["Figure 3: Spread and trade-offs"]
-        F3_1["Fig. 3-1: Efficiency spread"]
-        F3_2["Fig. 3-2: PCIe transfer cliff"]
-        F3_3["Fig. 3-3: Model radar"]
-    end
-
-    CSV --> PP
-    JSONL --> AUD
-    PP --> Fig1
-    PP --> Fig3
-    AUD --> Fig2
-```
-
 ## Sample figures
 
 ### Figure 1: Portability across CPUs and GPUs
