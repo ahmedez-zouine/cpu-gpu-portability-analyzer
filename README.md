@@ -17,8 +17,8 @@ A zero-bloat Python CLI and Jupyter toolkit (`numpy` + `pandas` only) for rigoro
 ### Figure 2: `portable-cpp-v1` Native-Baseline Qualification & Multi-Node MPI Scaling
 ![Figure 2: Campaign Qualification and MPI Scaling](figures/fig2_campaign_mpi_scaling.svg)
 
-### Figure 3: Replicate Runtime Dispersion, PCIe Transfer Penalty & Multi-Axis Portability Profiles
-![Figure 3: Runtime Dispersion, Transfer Penalty, and Portability Radar](figures/fig3_tradeoff_radar_distributions.svg)
+### Figure 3: Cohort Efficiency Dispersion, PCIe Transfer Cliff & Archetype Envelopes
+![Figure 3: Cohort Efficiency Dispersion, PCIe Transfer Cliff, and Archetype Envelopes](figures/fig3_tradeoff_radar_distributions.svg)
 
 ---
 
