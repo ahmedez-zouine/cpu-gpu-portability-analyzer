@@ -93,7 +93,7 @@ python -m unittest discover -s tests -v
 
 Import this repository into SonarQube Cloud and check that its organization and project keys match `sonar-project.properties`. In the project's analysis settings, disable Automatic Analysis to use the coverage report from GitHub Actions. Store a token with **Execute Analysis** permission in the repository's Actions secrets as `SONAR_TOKEN`.
 
-The SonarCloud workflow runs tests and generates coverage on pushes to `feat/sonarqube-cloud` and `main`, and on pull requests targeting `main`. Direct feature-branch scans require a SonarQube plan with branch analysis. Fork and Dependabot pull requests run the tests without uploading a scan.
+The SonarCloud workflow runs tests and generates coverage on pushes to `feat/sonarqube-cloud` and `main`, and on pull requests targeting `main`. It uploads coverage and checks the quality gate on `main` and on same-repository pull requests into `main`, except for Dependabot runs. Set the SonarQube project's main branch to `main` so pull requests use the same baseline as GitHub.
 
 ## Metrics
 
