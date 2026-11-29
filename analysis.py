@@ -3,13 +3,15 @@
 
 import argparse
 import html
+import io
 import itertools
 import json
 import os
-import re
 import sys
 import numpy as np
 import pandas as pd
+
+from workspace_paths import WorkspacePathError, report_file, workspace_path
 
 STATE_MIXED_FAILURE = "mixed failure"
 STATE_PARTIAL_MISSING = "partial missing"
@@ -112,8 +114,58 @@ def render_svg(result, kind="heatmap"):
     )
 
 
-def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
-    os.makedirs(outdir, exist_ok=True)
+def _read_benchmarks(path, ext):
+    with path.open("rb") as raw:
+        signature = raw.read(4096).lstrip()
+        if signature.startswith((b"%PDF-", b"PK\x03\x04")) or b"\x00" in signature:
+            raise ValueError(
+                "This file contains a document or binary data, not a benchmark timing table. Export measurements as UTF-8 CSV, TSV or JSON."
+            )
+        raw.seek(0)
+        with io.TextIOWrapper(raw, encoding="utf-8-sig") as stream:
+            if ext in {".jsonl", ".ndjson"}:
+                records = []
+                for line_number, line in enumerate(stream, 1):
+                    if not line.strip():
+                        continue
+                    try:
+                        row = json.loads(line)
+                    except json.JSONDecodeError as exc:
+                        raise ValueError(
+                            f"Invalid JSON on JSONL/NDJSON line {line_number}. Each nonempty line must contain one complete JSON object. No rows were analyzed."
+                        ) from exc
+                    if not isinstance(row, dict):
+                        raise ValueError(
+                            f"JSONL/NDJSON line {line_number} must be a row object, not an array, null or scalar. No rows were analyzed."
+                        )
+                    records.append(row)
+                    if len(records) > 200000:
+                        raise ValueError("At most 200,000 input rows are supported; split this benchmark collection.")
+                return pd.DataFrame(records)
+            if ext == ".json":
+                obj = json.load(stream)
+                if isinstance(obj, dict):
+                    obj = obj.get("results", obj.get("benchmarks", obj.get("data")))
+                if not isinstance(obj, list):
+                    raise ValueError("JSON must be an array of row objects, or an object containing results, benchmarks, or data.")
+                return pd.DataFrame(obj)
+            return pd.read_csv(stream, sep=None, engine="python", dtype=str, keep_default_na=False)
+
+
+def _wide_timing_parts(name):
+    stem, _, unit = name.rpartition("_")
+    if unit.lower() not in {"s", "ms", "us", "ns"} or "\n" in name:
+        return None
+    # The first delimiter follows a nonempty implementation. The kernel can contain underscores.
+    delimiter = stem.find("_", 1)
+    if delimiter == -1 or delimiter == len(stem) - 1:
+        return None
+    return stem[:delimiter], stem[delimiter + 1:], unit
+
+
+def run_analysis(p, outdir, benchmarks_path=None, write_svg=False, *, workspace=None):
+    outdir = workspace_path(outdir, workspace)
+    outdir.mkdir(parents=True, exist_ok=True)
     result = {}
     try:
         if p.get("useDemoData", True):
@@ -150,53 +202,18 @@ def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
             df = pd.DataFrame(records)
             source = "Synthetic example — illustrative only; not measured hardware results"
         else:
-            path = benchmarks_path
-            if not path or not os.path.isfile(path):
+            path = workspace_path(benchmarks_path, workspace) if benchmarks_path else None
+            if path is None or not path.is_file():
                 raise ValueError("Select a benchmark file or the synthetic example.")
-            ext = os.path.splitext(str(path))[1].lower()
+            source = os.path.basename(benchmarks_path)
+            ext = os.path.splitext(source)[1].lower()
             if ext not in [".csv", ".tsv", ".json", ".jsonl", ".ndjson"]:
                 raise ValueError(
                     "Unsupported benchmark input: "
                     + (ext or "unknown file type")
                     + ". Provide CSV, TSV, JSON or JSONL/NDJSON measurements, not a PDF/document."
                 )
-            with open(path, "rb") as f:
-                signature = f.read(4096).lstrip()
-            if signature.startswith(b"%PDF-") or signature.startswith(b"PK\x03\x04") or b"\x00" in signature:
-                raise ValueError(
-                    "This file contains a document or binary data, not a benchmark timing table. Export measurements as UTF-8 CSV, TSV or JSON."
-                )
-            if ext in [".jsonl", ".ndjson"]:
-                records = []
-                with open(path, encoding="utf-8-sig") as f:
-                    for line_number, line in enumerate(f, 1):
-                        if not line.strip():
-                            continue
-                        try:
-                            row = json.loads(line)
-                        except json.JSONDecodeError as exc:
-                            raise ValueError(
-                                f"Invalid JSON on JSONL/NDJSON line {line_number}. Each nonempty line must contain one complete JSON object. No rows were analyzed."
-                            ) from exc
-                        if not isinstance(row, dict):
-                            raise ValueError(
-                                f"JSONL/NDJSON line {line_number} must be a row object, not an array, null or scalar. No rows were analyzed."
-                            )
-                        records.append(row)
-                        if len(records) > 200000:
-                            raise ValueError("At most 200,000 input rows are supported; split this benchmark collection.")
-                df = pd.DataFrame(records)
-            elif ext == ".json":
-                with open(path, encoding="utf-8-sig") as f:
-                    obj = json.load(f)
-                if isinstance(obj, dict):
-                    obj = obj.get("results", obj.get("benchmarks", obj.get("data")))
-                if not isinstance(obj, list):
-                    raise ValueError("JSON must be an array of row objects, or an object containing results, benchmarks, or data.")
-                df = pd.DataFrame(obj)
-            else:
-                df = pd.read_csv(path, sep=None, engine="python", dtype=str, keep_default_na=False)
-            source = os.path.basename(path)
+            df = _read_benchmarks(path, ext)
 
         if len(df) == 0:
             raise ValueError("The input contains no data rows.")
@@ -208,8 +225,7 @@ def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
         raw_mapping = p.get("mapping") or {}
         mapping = {k: raw_mapping.get(k) or guessed.get(k, "") for k in FIELDS} if p.get("autoMap", False) else dict(raw_mapping)
 
-        wide_columns = [(name, re.match(r"^(.+?)_(.+)_(ns|us|ms|s)$", name, re.I)) for name in df.columns]
-        wide_columns = [(name, match.groups()) for name, match in wide_columns if match]
+        wide_columns = [(name, parts) for name in df.columns if (parts := _wide_timing_parts(name))]
         canonical_runtime = any(
             name.lower() in ["runtime_ms", "runtime", "time_ms", "time", "elapsed", "runtime_s"] for name in df.columns
         )
@@ -617,18 +633,21 @@ def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
             measurements=len(canonical),
             settings=p,
         )
-        pd.DataFrame(scores).to_csv(os.path.join(outdir, "ranking.csv"), index=False)
-        pd.DataFrame(device_rows).to_csv(os.path.join(outdir, "device_efficiency.csv"), index=False)
-        pd.DataFrame(cell_rows).to_csv(os.path.join(outdir, "workload_measurements.csv"), index=False)
+        with report_file(outdir, "ranking.csv") as stream:
+            pd.DataFrame(scores).to_csv(stream, index=False)
+        with report_file(outdir, "device_efficiency.csv") as stream:
+            pd.DataFrame(device_rows).to_csv(stream, index=False)
+        with report_file(outdir, "workload_measurements.csv") as stream:
+            pd.DataFrame(cell_rows).to_csv(stream, index=False)
         if write_svg:
-            with open(os.path.join(outdir, "relative_efficiency.svg"), "w", encoding="utf-8") as sf:
+            with report_file(outdir, "relative_efficiency.svg") as sf:
                 sf.write(render_svg(result, "heatmap"))
-            with open(os.path.join(outdir, "portability_ranking.svg"), "w", encoding="utf-8") as sf:
+            with report_file(outdir, "portability_ranking.svg") as sf:
                 sf.write(render_svg(result, "ranking"))
     except Exception as exc:
         result = {"error": f"{type(exc).__name__}: {exc}", "settings": p}
 
-    with open(os.path.join(outdir, "results.json"), "w", encoding="utf-8") as f:
+    with report_file(outdir, "results.json") as f:
         json.dump(result, f, allow_nan=False, indent=2)
     return result
 
@@ -745,7 +764,10 @@ def main():
             "candidate": args.candidates,
         },
     }
-    res = run_analysis(params, args.outdir, benchmarks_path=args.input, write_svg=args.svg)
+    try:
+        res = run_analysis(params, args.outdir, benchmarks_path=args.input, write_svg=args.svg)
+    except WorkspacePathError as exc:
+        parser.error(str(exc))
     _print_summary(res, args.outdir)
 
 

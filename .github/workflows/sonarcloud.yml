@@ -41,7 +41,7 @@ jobs:
           COVERAGE_FILE: build/sonar/.coverage
         run: |
           mkdir -p build/sonar
-          /usr/bin/python3 -m coverage run --source=analysis,campaign_audit -m unittest discover -s tests -v
+          /usr/bin/python3 -m coverage run --source=analysis,campaign_audit,workspace_paths -m unittest discover -s tests -v
           /usr/bin/python3 -m coverage xml -o build/sonar/python-coverage.xml
           /usr/bin/python3 -m coverage report -m
 

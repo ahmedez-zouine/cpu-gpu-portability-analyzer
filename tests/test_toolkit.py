@@ -2,9 +2,11 @@ import copy
 import io
 import json
 import os
+import shutil
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
@@ -16,11 +18,72 @@ import analysis
 import campaign_audit
 from analysis import run_analysis
 from campaign_audit import audit_campaign
+from workspace_paths import WorkspacePathError, report_file, workspace_path
 
 
 class ToolkitTests(unittest.TestCase):
-    def test_synthetic_demo_analysis(self):
+    def setUp(self):
+        self.addCleanup(os.chdir, os.getcwd())
+        os.chdir(ROOT_DIR)
+
+    def test_workspace_boundaries(self):
         with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "data"
+            root.mkdir()
+            sibling = Path(tmp) / "data-other"
+            sibling.mkdir()
+            (root / "link").symlink_to(sibling, target_is_directory=True)
+            (root / "nested").mkdir()
+            (root / "inside").symlink_to(root / "nested", target_is_directory=True)
+            self.assertEqual(workspace_path("inside", root), (root / "nested").resolve())
+            for path in ("../data-other", sibling, "link/reports"):
+                with self.subTest(path=path), self.assertRaises(WorkspacePathError):
+                    run_analysis({"useDemoData": True}, path, workspace=root)
+            result = run_analysis({"useDemoData": False}, "reports", sibling / "data.csv", workspace=root)
+            self.assertIn("inside the workspace", result["error"])
+            with self.assertRaises(WorkspacePathError):
+                audit_campaign("link/records.jsonl", "reports", workspace=root)
+            records = root / "records.jsonl"
+            records.touch()
+            with self.assertRaises(WorkspacePathError):
+                audit_campaign(records, "link/reports", workspace=root)
+            self.assertEqual(list(sibling.iterdir()), [])
+
+    def test_report_replacement_and_interrupted_write(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            original = root / "original"
+            original.write_text("original")
+            report = root / "results.json"
+            report.symlink_to(original)
+            with report_file(root, report.name) as stream:
+                stream.write("complete")
+            self.assertEqual(original.read_text(), "original")
+            self.assertFalse(report.is_symlink())
+            with self.assertRaises(RuntimeError):
+                with report_file(root, report.name) as stream:
+                    stream.write("partial")
+                    raise RuntimeError("interrupted")
+            self.assertEqual(report.read_text(), "complete")
+            self.assertEqual(set(root.iterdir()), {original, report})
+
+    def test_wide_timing_names(self):
+        cases = {
+            "AoS_Jacobi_2D_MS": ("AoS", "Jacobi_2D", "MS"),
+            "_impl_kernel_us": ("_impl", "kernel", "us"),
+            "A___ns": ("A", "_", "ns"),
+            "impl__ms": None,
+            "_kernel_ms": None,
+            "impl_kernel_ticks": None,
+            "impl_ker\nnel_s": None,
+            "a_" * 20_000 + "invalid": None,
+        }
+        for name, expected in cases.items():
+            with self.subTest(name=name[:50]):
+                self.assertEqual(analysis._wide_timing_parts(name), expected)
+
+    def test_synthetic_demo_analysis(self):
+        with tempfile.TemporaryDirectory(dir=ROOT_DIR) as tmp:
             res = run_analysis({"useDemoData": True, "bootstrap": 50}, outdir=tmp, write_svg=True)
             self.assertNotIn("error", res)
             self.assertEqual(res["measurements"], 248)
@@ -33,7 +96,7 @@ class ToolkitTests(unittest.TestCase):
 
     def test_all_fields_csv_policies_and_gpu_subset(self):
         csv_path = os.path.join(ROOT_DIR, "benchmarks_all_fields.csv")
-        with tempfile.TemporaryDirectory() as tmp:
+        with tempfile.TemporaryDirectory(dir=ROOT_DIR) as tmp:
             strict_res = run_analysis(
                 {"useDemoData": False, "autoMap": True, "missingPolicy": "strict", "bootstrap": 30},
                 outdir=os.path.join(tmp, "strict"),
@@ -79,7 +142,7 @@ class ToolkitTests(unittest.TestCase):
             self.assertAlmostEqual(g_map["triton_autotune / Triton"]["portability"], 1.0, places=5)
 
     def test_json_jsonl_wide_and_error_paths(self):
-        with tempfile.TemporaryDirectory() as tmp:
+        with tempfile.TemporaryDirectory(dir=ROOT_DIR) as tmp:
             # 1. JSON wrapper with replicate runtime array and fixedPrecision
             json_path = os.path.join(tmp, "bench.json")
             with open(json_path, "w", encoding="utf-8") as f:
@@ -162,7 +225,7 @@ class ToolkitTests(unittest.TestCase):
             first_rec = json.loads(f.readline())
         hw_sha = first_rec["provenance"]["hardware"]["sha256"]
 
-        with tempfile.TemporaryDirectory() as tmp:
+        with tempfile.TemporaryDirectory(dir=ROOT_DIR) as tmp:
             # Unpaired bootstrap + hardware alias mapping + JSON array wrapper
             rep = audit_campaign(
                 input_path=jsonl_path,
@@ -234,7 +297,7 @@ class ToolkitTests(unittest.TestCase):
             with open(os.path.join(ROOT_DIR, "schema", schema_name), "r", encoding="utf-8") as sf:
                 self.assertIsInstance(json.load(sf), dict)
 
-        with tempfile.TemporaryDirectory() as tmp:
+        with tempfile.TemporaryDirectory(dir=ROOT_DIR) as tmp:
             buf1 = io.StringIO()
             with patch(
                 "sys.argv",
@@ -277,11 +340,11 @@ class ToolkitTests(unittest.TestCase):
             nb = json.load(f)
         self.assertEqual(nb.get("nbformat"), 4)
 
-        with tempfile.TemporaryDirectory() as tmp:
+        with tempfile.TemporaryDirectory(dir=ROOT_DIR) as tmp:
             prev_cwd = os.getcwd()
             try:
                 for fname in ("benchmarks_all_fields.csv", "sample_campaign_records.jsonl"):
-                    os.symlink(os.path.join(ROOT_DIR, fname), os.path.join(tmp, fname))
+                    shutil.copyfile(os.path.join(ROOT_DIR, fname), os.path.join(tmp, fname))
                 os.chdir(tmp)
                 ns = {"display": lambda *_args, **_kwargs: None}
                 for cell in nb["cells"]:

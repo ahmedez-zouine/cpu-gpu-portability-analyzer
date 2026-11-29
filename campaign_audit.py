@@ -13,6 +13,8 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
+from workspace_paths import WorkspacePathError, report_file, workspace_path
+
 HEX20_RE = re.compile(r"^[0-9a-f]{20}$")
 HEX64_RE = re.compile(r"^[0-9a-f]{64}$")
 
@@ -648,12 +650,18 @@ def audit_campaign(
     bootstrap_draws=10000,
     filters=None,
     write_svg=False,
+    *,
+    workspace=None,
 ):
-    os.makedirs(outdir, exist_ok=True)
+    records_path = workspace_path(input_path, workspace)
+    if not records_path.is_file():
+        raise ValueError("Select a campaign records file.")
+    outdir = workspace_path(outdir, workspace)
+    outdir.mkdir(parents=True, exist_ok=True)
     filters = filters or {}
     alias_map, alias_errors = parse_aliases(aliases_list or [])
 
-    with open(input_path, "r", encoding="utf-8-sig") as f:
+    with records_path.open(encoding="utf-8-sig") as f:
         text = f.read()
 
     source = os.path.basename(input_path)
@@ -865,13 +873,16 @@ def audit_campaign(
         "scaling": scaling_rows,
     }
 
-    pd.DataFrame(process_rows).to_csv(os.path.join(outdir, "filtered_processes.csv"), index=False)
-    pd.DataFrame(comparison_rows).to_csv(os.path.join(outdir, "comparison_cells.csv"), index=False)
-    pd.DataFrame(scaling_rows).to_csv(os.path.join(outdir, "scaling_curves.csv"), index=False)
-    with open(os.path.join(outdir, "import_report.json"), "w", encoding="utf-8") as rf:
+    with report_file(outdir, "filtered_processes.csv") as stream:
+        pd.DataFrame(process_rows).to_csv(stream, index=False)
+    with report_file(outdir, "comparison_cells.csv") as stream:
+        pd.DataFrame(comparison_rows).to_csv(stream, index=False)
+    with report_file(outdir, "scaling_curves.csv") as stream:
+        pd.DataFrame(scaling_rows).to_csv(stream, index=False)
+    with report_file(outdir, "import_report.json") as rf:
         json.dump(report, rf, indent=2)
     if write_svg and scaling_rows:
-        with open(os.path.join(outdir, "campaign_scaling.svg"), "w", encoding="utf-8") as sf:
+        with report_file(outdir, "campaign_scaling.svg") as sf:
             sf.write(render_scaling_svg(scaling_rows, source))
 
     return report
@@ -957,16 +968,19 @@ def main():
     parser.add_argument("--svg", action="store_true", help="Export campaign_scaling.svg summary figure.")
 
     args = parser.parse_args()
-    rep = audit_campaign(
-        input_path=args.input,
-        outdir=args.outdir,
-        attest_equivalence=args.attest_equivalence,
-        paired=args.paired,
-        aliases_list=args.alias,
-        bootstrap_draws=args.draws,
-        filters={"workload": args.workload, "precision": args.precision, "scaling": args.scaling, "site": args.site},
-        write_svg=args.svg,
-    )
+    try:
+        rep = audit_campaign(
+            input_path=args.input,
+            outdir=args.outdir,
+            attest_equivalence=args.attest_equivalence,
+            paired=args.paired,
+            aliases_list=args.alias,
+            bootstrap_draws=args.draws,
+            filters={"workload": args.workload, "precision": args.precision, "scaling": args.scaling, "site": args.site},
+            write_svg=args.svg,
+        )
+    except WorkspacePathError as exc:
+        parser.error(str(exc))
     _print_report(rep, args.outdir)
 
 

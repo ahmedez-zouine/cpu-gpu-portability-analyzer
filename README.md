@@ -36,6 +36,8 @@ This repository contains two Python command-line scripts (plus a Jupyter noteboo
 
 ## Quick start
 
+Run the commands from a workspace directory containing your input data and output folders. Relative paths start at that directory. Absolute paths and symlinks must also resolve inside it. Python callers can pass a trusted directory as the keyword argument `workspace` to `run_analysis` or `audit_campaign`.
+
 ### 1. Install dependencies
 
 ```bash
