@@ -89,6 +89,12 @@ To run the automated test suite locally:
 python -m unittest discover -s tests -v
 ```
 
+### SonarQube Cloud setup
+
+Import this repository into SonarQube Cloud and check that its organization and project keys match `sonar-project.properties`. In the project's analysis settings, disable Automatic Analysis to use the coverage report from GitHub Actions. Store a token with **Execute Analysis** permission in the repository's Actions secrets as `SONAR_TOKEN`.
+
+The SonarCloud workflow runs tests and generates coverage on pushes to `feat/sonarqube-cloud` and `main`, and on pull requests targeting `main`. Direct feature-branch scans require a SonarQube plan with branch analysis. Fork and Dependabot pull requests run the tests without uploading a scan.
+
 ## Metrics
 
 | Metric | Formula | Script |
