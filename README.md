@@ -19,8 +19,6 @@ This repository contains two Python command-line scripts (plus a Jupyter noteboo
   <a href="https://cdn.jsdelivr.net/gh/archsys-solvers/cpu-gpu-portability-analyzer@main/figures/fig1_portability_overview.pdf#view=FitH">
     <img src="figures/fig1_portability_overview.svg" width="100%" alt="Figure 1: Cross-Architecture Performance Portability Overview" />
   </a>
-  <br />
-  <sub>Click figure to open full-width vector PDF (<a href="figures/fig1_portability_overview.pdf">repo PDF</a>)</sub>
 </p>
 
 - `Fig. 1-1` (panel a): Sorts each model's efficiency from its best chip ($k=1$) to its fourth chip ($k=4$). `Kokkos` and `RAJA` stay above the 90% line across all four chips. `OpenMP` and `CUDA` drop to 0% as soon as $k$ goes past the chips they support.
@@ -32,8 +30,6 @@ This repository contains two Python command-line scripts (plus a Jupyter noteboo
   <a href="https://cdn.jsdelivr.net/gh/archsys-solvers/cpu-gpu-portability-analyzer@main/figures/fig2_campaign_mpi_scaling.pdf#view=FitH">
     <img src="figures/fig2_campaign_mpi_scaling.svg" width="100%" alt="Figure 2: Campaign Qualification and MPI Scaling" />
   </a>
-  <br />
-  <sub>Click figure to open full-width vector PDF (<a href="figures/fig2_campaign_mpi_scaling.pdf">repo PDF</a>)</sub>
 </p>
 
 - `Fig. 2-1` (panel a): Compares portable builds (`kokkos`, `raja`, `sycl`, `omp_target`) against `native_cuda` on an H100 $256^3$ stencil across 5 paired SLURM blocks (10,000 bootstrap draws). `kokkos` ($0.927\times$), `raja` ($0.895\times$), and `sycl` ($0.861\times$) all clear the $0.80\times$ floor, while `omp_target` is recorded as an out-of-memory (`OOM`) failure instead of being dropped.
@@ -45,8 +41,6 @@ This repository contains two Python command-line scripts (plus a Jupyter noteboo
   <a href="https://cdn.jsdelivr.net/gh/archsys-solvers/cpu-gpu-portability-analyzer@main/figures/fig3_tradeoff_radar_distributions.pdf#view=FitH">
     <img src="figures/fig3_tradeoff_radar_distributions.svg" width="100%" alt="Figure 3: Cohort Efficiency Dispersion, PCIe Transfer Cliff, and Archetype Envelopes" />
   </a>
-  <br />
-  <sub>Click figure to open full-width vector PDF (<a href="figures/fig3_tradeoff_radar_distributions.pdf">repo PDF</a>)</sub>
 </p>
 
 - `Fig. 3-1` (panel a): Plots boxplots and individual points for every completed workload ($n=64$ for `Kokkos` and `RAJA`, $n=62$ for `SYCL`, $n=30$ for `Triton`, $n=32$ for `OpenMP`, and $n=16$ for `CUDA`) so you can see the full spread behind the average score.
