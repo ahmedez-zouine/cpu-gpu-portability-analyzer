@@ -100,9 +100,9 @@ The SonarCloud workflow runs tests and generates coverage on pushes to `feat/son
 | Metric | Formula | Script |
 | :--- | :--- | :--- |
 | Tuple efficiency | $e(a,d,w) = \min_{a' \in S_{\text{ok}}} T(a',d,w) / T(a,d,w)$ | `analysis.py` |
-| Device efficiency | $E(a,d) = \left(\prod_{w} e(a,d,w)\right)^{1/\|W\|}$ | `analysis.py` |
-| Performance portability | $\text{PP}(a) = \|D\| / \sum_{d \in D} \frac{1}{E(a,d)}$ | `analysis.py` |
-| Native baseline ratio | $\text{median}_b(T_{\text{native}, b}) / \text{median}_b(T_{\text{model}, b})$ (or paired block median) | `campaign_audit.py` |
+| Device efficiency | $E(a,d) = \left(\prod_{w} e(a,d,w)\right)^{1/\lvert W \rvert}$ | `analysis.py` |
+| Performance portability | $\text{PP}(a) = \lvert D \rvert / \sum_{d \in D} \frac{1}{E(a,d)}$ | `analysis.py` |
+| Native baseline ratio | $\text{median}(T_{\text{native},b}) / \text{median}(T_{\text{model},b})$ (or paired block median) | `campaign_audit.py` |
 | MPI strong efficiency | $T(1) / (P \cdot T(P))$ | `campaign_audit.py` |
 | MPI weak efficiency | $T(1) / T(P)$ (fixed work per rank) | `campaign_audit.py` |
 
