@@ -2,10 +2,8 @@
 """Audit portable-cpp-v1 campaign records, native-baseline ratios, and MPI strong/weak scaling."""
 
 import argparse
-import csv
 import hashlib
 import html
-import io
 import json
 import math
 import os
@@ -352,14 +350,14 @@ def validate_semantics(r):
     if c["devices_per_rank"] != (0 if c["site_role"] == "cpu" else 1):
         errs.append("devices_per_rank conflicts with hardware role")
 
-    g, l, p = c["global_shape"], c["local_shape"], c["ranks"]
-    if isinstance(g, list) and isinstance(l, list) and _is_int(p) and p >= 1:
+    g, loc, p = c["global_shape"], c["local_shape"], c["ranks"]
+    if isinstance(g, list) and isinstance(loc, list) and _is_int(p) and p >= 1:
         if c["workload"] == "stencil":
-            valid = len(g) == 3 and len(l) == 3 and g[0] == l[0] * p and g[1] == l[1] and g[2] == l[2]
+            valid = len(g) == 3 and len(loc) == 3 and g[0] == loc[0] * p and g[1] == loc[1] and g[2] == loc[2]
         elif c["workload"] == "spmv":
-            valid = len(g) == 2 and len(l) == 2 and g[0] == g[1] and g[0] == l[0] * p and g[1] == l[1]
+            valid = len(g) == 2 and len(loc) == 2 and g[0] == g[1] and g[0] == loc[0] * p and g[1] == loc[1]
         else:
-            valid = len(g) == 1 and len(l) == 1 and g[0] == l[0] * p
+            valid = len(g) == 1 and len(loc) == 1 and g[0] == loc[0] * p
         if not valid:
             errs.append("Global/local shape does not match campaign rank decomposition")
 
@@ -606,8 +604,11 @@ def curve_key(r, alias_map):
     )
 
 
+def _esc_xml(val):
+    return html.escape(str(val), quote=True)
+
+
 def render_scaling_svg(scaling_rows, source):
-    esc = lambda s: html.escape(str(s), quote=True)
     series_names = sorted({r["series"] for r in scaling_rows})
     width, height = 960, 140 + max(len(series_names) * 120, 260)
     palette = ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#D55E00"]
@@ -616,7 +617,7 @@ def render_scaling_svg(scaling_rows, source):
         pts = sorted([r for r in scaling_rows if r["series"] == sname], key=lambda x: x["ranks"])
         y_top = 80 + idx * 120
         color = palette[idx % len(palette)]
-        body.append(f'<text x="16" y="{y_top}" font-size="14" font-weight="bold" fill="{color}">{esc(sname)}</text>')
+        body.append(f'<text x="16" y="{y_top}" font-size="14" font-weight="bold" fill="{color}">{_esc_xml(sname)}</text>')
         for j, pt in enumerate(pts):
             bx = 30 + j * 220
             eff = pt["parallel_efficiency"]
@@ -624,7 +625,7 @@ def render_scaling_svg(scaling_rows, source):
             sp_str = f"speedup={pt['speedup']:.2f}x" if pt["speedup"] is not None else "speedup=—"
             body.append(
                 f'<rect x="{bx}" y="{y_top + 12}" width="205" height="68" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>'
-                f'<text x="{bx + 10}" y="{y_top + 33}" font-size="13" font-weight="bold">P={pt["ranks"]} ({esc(pt["mode"])})</text>'
+                f'<text x="{bx + 10}" y="{y_top + 33}" font-size="13" font-weight="bold">P={pt["ranks"]} ({_esc_xml(pt["mode"])})</text>'
                 f'<text x="{bx + 10}" y="{y_top + 52}" font-size="12">{pt["time_ms"]:.3f} ms/inv</text>'
                 f'<text x="{bx + 10}" y="{y_top + 70}" font-size="11.5" fill="#334155">{sp_str} · {eff_str}</text>'
             )
@@ -633,7 +634,7 @@ def render_scaling_svg(scaling_rows, source):
         f'<rect width="100%" height="100%" fill="white"/>'
         f'<g font-family="sans-serif" fill="#1E293B">'
         f'<text x="16" y="30" font-size="20">MPI Strong &amp; Weak Scaling Summary</text>'
-        f'<text x="16" y="50" font-size="12" fill="#64748B">Source: {esc(source)} · 10,000-draw allocation-block bootstrap</text>'
+        f'<text x="16" y="50" font-size="12" fill="#64748B">Source: {_esc_xml(source)} · 10,000-draw allocation-block bootstrap</text>'
         f'{"".join(body)}</g></svg>'
     )
 
@@ -756,7 +757,7 @@ def audit_campaign(
         cells_by_key.setdefault(cell_key(r, alias_map), []).append(r)
 
     comparison_rows = []
-    for ckey, cell_recs in cells_by_key.items():
+    for cell_recs in cells_by_key.values():
         label = cell_label(cell_recs[0], alias_map)
         models = {}
         for r in cell_recs:

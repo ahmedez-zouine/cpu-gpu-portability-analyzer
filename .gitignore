@@ -19,5 +19,11 @@ demo-output/
 *-output/
 local-workspace/
 
+# Coverage & SonarQube
+build/
+.coverage
+coverage.xml
+.scannerwork/
+
 # OS files
 .DS_Store

@@ -1,0 +1,66 @@
+name: SonarCloud Code Analysis
+
+on:
+  push:
+    branches: [main, feat/sonarqube-cloud]
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sonarcloud-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analyze:
+    name: Python analysis and tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out source with full history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install Python dependencies and coverage reporter
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-numpy python3-pandas python3-coverage
+
+      - name: Compile Python sources
+        run: /usr/bin/python3 -m py_compile analysis.py campaign_audit.py
+
+      - name: Run unit tests and generate XML coverage
+        env:
+          COVERAGE_FILE: build/sonar/.coverage
+        run: |
+          mkdir -p build/sonar
+          /usr/bin/python3 -m coverage run --source=analysis,campaign_audit -m unittest discover -s tests -v
+          /usr/bin/python3 -m coverage xml -o build/sonar/python-coverage.xml
+          /usr/bin/python3 -m coverage report -m
+
+      - name: Check SonarQube Cloud credentials
+        id: sonar
+        if: >-
+          github.actor != 'dependabot[bot]' &&
+          (github.ref == 'refs/heads/main' ||
+           (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        run: |
+          if [[ -z "$SONAR_TOKEN" ]]; then
+            echo "::error::Set the SONAR_TOKEN Actions secret to a token with Execute Analysis permission for the project in sonar-project.properties."
+            exit 1
+          fi
+
+      - name: Analyze Python and wait for the quality gate
+        if: steps.sonar.outcome == 'success'
+        uses: SonarSource/sonarqube-scan-action@59202af334b4ba7b5db01b701b8e79f8b3bef0f4 # v8.5.0
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
