@@ -30,23 +30,6 @@ This repository contains two Python command-line scripts (plus a Jupyter noteboo
 - `Fig. 3-2` (panel b): Shows `Kokkos` GPU speedup over a 96-core `EPYC 9654` CPU at $N = 16\text{M}$ (`fp64`). When host-to-device copies are included in the timer, PCIe bandwidth limits GPU speedup to $4.0\times$ to $4.7\times$. When data stays in GPU HBM memory, speedup jumps to $11.5\times$ to $13.9\times$ across `StreamTriad`, `Stencil3D`, and `GEMM`.
 - `Fig. 3-3` (panel c): Compares four different model types across five $[0, 100]$ axes (`CPU Eff.`, `GPU fp32`, `GPU fp64`, `Coverage`, and `Supported Eff.`). You can see the shape difference between an all-around portable model (`Kokkos`), a nearly complete model (`SYCL`), a GPU specialist (`Triton`), and a CPU specialist (`OpenMP`).
 
-## Files in this repo
-
-```text
-.
-├── analysis.py                     # CLI and module for cross-device Performance Portability (PP)
-├── campaign_audit.py               # CLI and module for portable-cpp-v1 audit and MPI scaling
-├── figures/                        # Vector PDF, SVG, and 300-DPI PNG figures
-├── notebook.ipynb                  # Jupyter notebook running both workflows
-├── benchmarks_all_fields.csv       # 1,460-row CPU/GPU CSV dataset covering all 10 PP fields
-├── sample_campaign_records.jsonl   # 61-record campaign JSONL (single-GPU + MPI strong/weak scaling)
-├── schema/
-│   ├── campaign_config.json        # portable-cpp-v1 protocol and sampling settings
-│   └── results.schema.json         # JSON Schema (2020-12) for process-level records
-├── requirements.txt                # Dependencies: numpy, pandas
-└── ABOUT.md                        # Input rules, metric details, and limits
-```
-
 ## Quick start
 
 ### 1. Install dependencies
