@@ -1,57 +1,54 @@
-name: SonarQube Cloud
+name: SonarCloud Code Analysis
 
 on:
   push:
     branches: [main]
   pull_request:
+    branches: [main]
     types: [opened, synchronize, reopened]
   workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: sonarcloud-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  sonarcloud:
-    name: SonarQube Cloud Analysis
-    runs-on: ubuntu-latest
+  analyze:
+    name: Python analysis and tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - name: Check out source with full history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: "pip"
-
-      - name: Install dependencies and coverage
+      - name: Install Python dependencies and coverage reporter
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt coverage
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-numpy python3-pandas python3-coverage
 
-      - name: Run tests with XML coverage report
-        run: |
-          coverage run --source=analysis,campaign_audit -m unittest discover -s tests -v
-          coverage xml -o coverage.xml
-          coverage report -m
+      - name: Compile Python sources
+        run: /usr/bin/python3 -m py_compile analysis.py campaign_audit.py
 
-      - name: Check SONAR_TOKEN secret
-        id: sonar_token
+      - name: Run unit tests and generate XML coverage
         env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          COVERAGE_FILE: build/sonar/.coverage
         run: |
-          if [ -n "$SONAR_TOKEN" ]; then
-            echo "configured=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "configured=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::SONAR_TOKEN secret is not set yet. Add SONAR_TOKEN in GitHub Settings -> Secrets and variables -> Actions (and disable Automatic Analysis in SonarQube Cloud) to upload CI coverage."
-          fi
+          mkdir -p build/sonar
+          /usr/bin/python3 -m coverage run --source=analysis,campaign_audit -m unittest discover -s tests -v
+          /usr/bin/python3 -m coverage xml -o build/sonar/python-coverage.xml
+          /usr/bin/python3 -m coverage report -m
 
-      - name: Run SonarQube Cloud Scan
-        if: steps.sonar_token.outputs.configured == 'true'
-        uses: SonarSource/sonarqube-scan-action@v5
+      - name: Analyze Python and wait for the quality gate
+        if: >-
+          github.actor != 'dependabot[bot]' &&
+          (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+        uses: SonarSource/sonarqube-scan-action@59202af334b4ba7b5db01b701b8e79f8b3bef0f4 # v8.5.0
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}

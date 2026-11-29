@@ -1,7 +1,8 @@
 # CPU and GPU performance portability toolkit
 
 [![CI](https://github.com/archsys-solvers/cpu-gpu-portability-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/archsys-solvers/cpu-gpu-portability-analyzer/actions/workflows/ci.yml)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=archsys-solvers_cpu-gpu-portability-analyzer&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=archsys-solvers_cpu-gpu-portability-analyzer)
+[![SonarCloud Code Analysis](https://github.com/archsys-solvers/cpu-gpu-portability-analyzer/actions/workflows/sonarcloud.yml/badge.svg)](https://github.com/archsys-solvers/cpu-gpu-portability-analyzer/actions/workflows/sonarcloud.yml)
+[![SonarCloud Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=ahmedez-zouine_cpu-gpu-portability-analyzer&metric=alert_status)](https://sonarcloud.io/project/overview?id=ahmedez-zouine_cpu-gpu-portability-analyzer)
 
 This repository contains two Python command-line scripts (plus a Jupyter notebook) for analyzing CPU and GPU benchmark timings using only `numpy` and `pandas`.
 

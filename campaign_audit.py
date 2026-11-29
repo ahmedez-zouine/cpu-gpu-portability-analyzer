@@ -350,14 +350,14 @@ def validate_semantics(r):
     if c["devices_per_rank"] != (0 if c["site_role"] == "cpu" else 1):
         errs.append("devices_per_rank conflicts with hardware role")
 
-    g, l, p = c["global_shape"], c["local_shape"], c["ranks"]
-    if isinstance(g, list) and isinstance(l, list) and _is_int(p) and p >= 1:
+    g, loc, p = c["global_shape"], c["local_shape"], c["ranks"]
+    if isinstance(g, list) and isinstance(loc, list) and _is_int(p) and p >= 1:
         if c["workload"] == "stencil":
-            valid = len(g) == 3 and len(l) == 3 and g[0] == l[0] * p and g[1] == l[1] and g[2] == l[2]
+            valid = len(g) == 3 and len(loc) == 3 and g[0] == loc[0] * p and g[1] == loc[1] and g[2] == loc[2]
         elif c["workload"] == "spmv":
-            valid = len(g) == 2 and len(l) == 2 and g[0] == g[1] and g[0] == l[0] * p and g[1] == l[1]
+            valid = len(g) == 2 and len(loc) == 2 and g[0] == g[1] and g[0] == loc[0] * p and g[1] == loc[1]
         else:
-            valid = len(g) == 1 and len(l) == 1 and g[0] == l[0] * p
+            valid = len(g) == 1 and len(loc) == 1 and g[0] == loc[0] * p
         if not valid:
             errs.append("Global/local shape does not match campaign rank decomposition")
 

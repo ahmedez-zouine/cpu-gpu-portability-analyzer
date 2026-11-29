@@ -11,6 +11,9 @@ import sys
 import numpy as np
 import pandas as pd
 
+STATE_MIXED_FAILURE = "mixed failure"
+STATE_PARTIAL_MISSING = "partial missing"
+
 FIELDS = [
     "implementation",
     "programming_model",
@@ -392,12 +395,12 @@ def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
             fail = g.status.isin(["failed", "unsupported"]).any()
             missing = g.status.eq("missing").any()
             state = (
-                ("mixed failure" if len(values) else ("failed" if g.status.eq("failed").any() else "unsupported"))
+                (STATE_MIXED_FAILURE if len(values) else ("failed" if g.status.eq("failed").any() else "unsupported"))
                 if fail
                 else ("ok" if len(values) else "missing")
             )
             if missing and len(values) and not fail:
-                state = "partial missing"
+                state = STATE_PARTIAL_MISSING
             ids = g.loc[g["repeat"].ne(""), "repeat"]
             duplicate_repeat += int(ids.duplicated().sum())
             grouped[key] = dict(
@@ -428,7 +431,7 @@ def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
                 t = times.get((c, d) + w)
                 e[(c, d) + w] = (
                     0.0
-                    if g["state"] in ["failed", "unsupported", "mixed failure"]
+                    if g["state"] in ["failed", "unsupported", STATE_MIXED_FAILURE]
                     else (best[(d, w)] / t if g["state"] == "ok" and t is not None and best[(d, w)] is not None else None)
                 )
             policy = p.get("missingPolicy", "strict")
@@ -443,7 +446,7 @@ def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
                         vals = [x for x in vals if x is not None]
                 if not vals:
                     return None
-                if any(x == 0 for x in vals):
+                if any(x <= 0.0 for x in vals):
                     return 0.0
                 return float(len(vals) / sum(1 / x for x in vals)) if harmonic else float(np.exp(np.mean(np.log(vals))))
 
@@ -539,8 +542,8 @@ def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
                     matched_pairs=matched[c],
                     expected_pairs=len(relevant),
                     ok=sum(g["state"] == "ok" for g in relevant),
-                    missing=sum(g["state"] in ["missing", "partial missing"] for g in relevant),
-                    failure=sum(g["state"] in ["failed", "unsupported", "mixed failure"] for g in relevant),
+                    missing=sum(g["state"] in ["missing", STATE_PARTIAL_MISSING] for g in relevant),
+                    failure=sum(g["state"] in ["failed", "unsupported", STATE_MIXED_FAILURE] for g in relevant),
                 )
             )
             for d in devices:
@@ -582,9 +585,9 @@ def run_analysis(p, outdir, benchmarks_path=None, write_svg=False):
             warnings.append(
                 "Missing workload–device cells exist. Strict policy leaves affected portability scores undefined; available-case scores are not comparable on identical coverage."
             )
-        if any(g["state"] == "mixed failure" for g in grouped.values()):
+        if any(g["state"] == STATE_MIXED_FAILURE for g in grouped.values()):
             warnings.append("Some groups mix successful and failed attempts; they receive zero efficiency conservatively.")
-        if any(g["state"] == "partial missing" for g in grouped.values()):
+        if any(g["state"] == STATE_PARTIAL_MISSING for g in grouped.values()):
             warnings.append("Some groups include explicit missing attempts and successful attempts; treated as unknown, not fully supported.")
         if not mapping.get("workload"):
             warnings.append(
