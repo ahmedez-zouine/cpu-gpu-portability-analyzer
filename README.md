@@ -1,5 +1,7 @@
 # CPU and GPU performance portability toolkit
 
+[![CI](https://github.com/archsys-solvers/cpu-gpu-portability-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/archsys-solvers/cpu-gpu-portability-analyzer/actions/workflows/ci.yml)
+
 This repository contains two Python command-line scripts (plus a Jupyter notebook) for analyzing CPU and GPU benchmark timings using only `numpy` and `pandas`.
 
 1. `analysis.py` computes Pennycook harmonic-mean Performance Portability ($\text{PP}$), per-device efficiency, geometric-mean speedups, and 95% bootstrap confidence intervals from CSV, TSV, or JSON tables. It treats failed or unsupported runs (`0%`) separately from missing runs that have not been collected yet.
@@ -75,9 +77,15 @@ python campaign_audit.py sample_campaign_records.jsonl \
 
 You can map 64-character hardware hashes to readable names with `--alias SHA256=LABEL`, or filter runs with `--workload {stencil,spmv,reduction}`, `--scaling {single,strong,weak}`, and `--site {cpu,nvidia_gpu,amd_gpu,intel_gpu}`.
 
-### 4. Run in Jupyter
+### 4. Run in Jupyter or run tests
 
 Open `notebook.ipynb` in JupyterLab, VS Code, or Colab and run all cells to view the portability rankings and MPI scaling tables.
+
+To run the automated test suite locally:
+
+```bash
+python -m unittest discover -s tests -v
+```
 
 ## Metrics
 
