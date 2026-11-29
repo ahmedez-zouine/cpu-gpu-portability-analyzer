@@ -51,13 +51,19 @@ def guess_mapping(headers):
     return out
 
 
+def _esc(val):
+    return html.escape(str(val), quote=True)
+
+
+def _pct(val):
+    return "Unknown" if val is None else f"{val * 100:.1f}%"
+
+
 def render_svg(result, kind="heatmap"):
     candidates = result["candidates"]
     devices = result["devices"]
     width = 1000
     height = 140 + max(len(candidates) * 65, 240)
-    esc = lambda s: html.escape(str(s), quote=True)
-    pct = lambda v: "Unknown" if v is None else f"{v * 100:.1f}%"
     body = []
 
     if kind == "heatmap":
@@ -65,15 +71,15 @@ def render_svg(result, kind="heatmap"):
         cw = (width - left - 30) / max(len(devices), 1)
         for j, dev in enumerate(devices):
             body.append(
-                f'<text x="{left + j * cw + cw / 2:.1f}" y="70" text-anchor="middle" font-size="12">{esc(dev)}</text>'
+                f'<text x="{left + j * cw + cw / 2:.1f}" y="70" text-anchor="middle" font-size="12">{_esc(dev)}</text>'
             )
         eff_lookup = {(r["implementation"], r["device"]): r["efficiency"] for r in result["device_rows"]}
         for i, cand in enumerate(candidates):
-            body.append(f'<text x="12" y="{111 + i * 65}" font-size="13">{esc(cand)}</text>')
+            body.append(f'<text x="12" y="{111 + i * 65}" font-size="13">{_esc(cand)}</text>')
             for j, dev in enumerate(devices):
                 val = eff_lookup.get((cand, dev))
                 color = "#e5e7eb" if val is None else f"hsl(195,55%,{95 - 55 * val:.1f}%)"
-                label = "Missing" if val is None else pct(val)
+                label = "Missing" if val is None else _pct(val)
                 body.append(
                     f'<rect x="{left + j * cw:.1f}" y="{85 + i * 65}" width="{cw - 4:.1f}" height="58" rx="4" fill="{color}"/>'
                     f'<text x="{left + j * cw + cw / 2:.1f}" y="{119 + i * 65}" text-anchor="middle" font-size="15">{label}</text>'
@@ -84,9 +90,9 @@ def render_svg(result, kind="heatmap"):
             pp_val = row["portability"] or 0.0
             rank_str = row["rank"] if row["rank"] is not None else "—"
             body.append(
-                f'<text x="12" y="{105 + i * 65}" font-size="13">{esc(row["implementation"])}</text>'
+                f'<text x="12" y="{105 + i * 65}" font-size="13">{_esc(row["implementation"])}</text>'
                 f'<rect x="255" y="{85 + i * 65}" width="{pp_val * 560:.1f}" height="32" rx="3" fill="#318ba5"/>'
-                f'<text x="{265 + pp_val * 560:.1f}" y="{106 + i * 65}" font-size="13">{pct(row["portability"])} · rank {rank_str}</text>'
+                f'<text x="{265 + pp_val * 560:.1f}" y="{106 + i * 65}" font-size="13">{_pct(row["portability"])} · rank {rank_str}</text>'
             )
         title = "Performance portability ranking"
 
@@ -96,7 +102,7 @@ def render_svg(result, kind="heatmap"):
         f'<rect width="100%" height="100%" fill="white"/>'
         f'<g font-family="sans-serif" fill="#292720">'
         f'<text x="12" y="28" font-size="20">{title}</text>'
-        f'<text x="12" y="49" font-size="12">{esc(result["source"])} · {esc(result["policy"])} missing policy · {esc(result["aggregate"])} runtime</text>'
+        f'<text x="12" y="49" font-size="12">{_esc(result["source"])} · {_esc(result["policy"])} missing policy · {_esc(result["aggregate"])} runtime</text>'
         f'{"".join(body)}'
         f'<text x="12" y="{height - 15}" font-size="12">Observed-best reference within selected implementations; conditional on exact workload strata. {synth_note}</text>'
         f"</g></svg>"
