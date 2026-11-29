@@ -101,13 +101,11 @@ python -m unittest discover -s tests -v
 ## Input rules and outputs
 
 ### Timing tables (`analysis.py`)
-- Accepts UTF-8 `CSV`, `TSV`, `JSON`, `JSONL`, or `NDJSON`.
-- Long tables use one row per timed attempt and auto-map `implementation`, `programming_model` (optional), `kernel`, `device`, `problem_size`, `precision` (or `--fixed-precision`), `runtime_ms` (`--unit s|ms|us|ns`), `status` (optional), `repeat` (optional), and `workload` (optional). Wide tables use `implementation_kernel_unit` columns (such as `AoS_Jacobi_ms`) along with `--wide-device` and `--wide-precision`.
-- Every `ok` row must have a positive runtime (`> 0`). Never encode crashes or missing runs as `0`. Explicit `failed`, `error`, `timeout`, `oom`, and `unsupported` rows score `0%` efficiency. Blank, `NA`, `missing`, and `not_run` cells are treated as unknown (`strict` leaves affected scores undefined, `zero` sets them to `0%`, and `available` skips them).
-- Writes `ranking.csv`, `device_efficiency.csv`, `workload_measurements.csv`, and `results.json` (plus SVG charts with `--svg`).
+- Reads UTF-8 `CSV`, `TSV`, `JSON`, or `JSONL` in long format (one row per run) or wide format (`impl_kernel_unit` columns like `AoS_Jacobi_ms` with `--wide-device` and `--wide-precision`).
+- Successful (`ok`) rows must have `runtime > 0`. Failed (`oom`, `timeout`, `error`) and `unsupported` rows get `0%` efficiency, while blank, `NA`, and `not_run` cells stay unknown (`strict` = undefined, `zero` = `0%`, `available` = skipped).
+- Saves `ranking.csv`, `device_efficiency.csv`, `workload_measurements.csv`, and `results.json` (plus SVGs with `--svg`).
 
 ### Campaign records (`campaign_audit.py`)
-- Checks each record against `schema/results.schema.json` and `schema/campaign_config.json`.
-- Verifies that `case_id` matches the 20-character SHA-256 hash of `case`, rejects duplicate `(case_id, block_id, replicate_index, hardware_sha256)` entries, checks numerical accuracy (`reference_precision_bits >= 53`, or `>= 64` for `fp64`, and `max_scaled_error <= 1`), and requires 20 ordered samples (`0..19`) per `ok` process where `elapsed_seconds` equals the maximum across MPI ranks.
-- Aggregates `samples -> process medians -> SLURM block_id medians` (`ms/invocation`) and resamples blocks (`10,000` draws) for 95% intervals. Ratios against native baselines and $P=1$ MPI runs require `--attest-equivalence` (with optional `--paired` block matching).
-- Writes `import_report.json`, `filtered_processes.csv`, `comparison_cells.csv`, and `scaling_curves.csv` (plus `campaign_scaling.svg` with `--svg`).
+- Validates each record against `schema/results.schema.json`, `case_id` SHA-256 hashes, numerical error limits (`max_scaled_error <= 1`), and 20 ordered samples per `ok` process.
+- Aggregates `samples -> process median -> SLURM block_id median` (`ms/invocation`) with 10,000-draw bootstrap intervals. Pass `--attest-equivalence` (and optional `--paired`) to compute native-baseline and `P=1` MPI ratios.
+- Saves `import_report.json`, `filtered_processes.csv`, `comparison_cells.csv`, and `scaling_curves.csv` (plus `campaign_scaling.svg` with `--svg`).
