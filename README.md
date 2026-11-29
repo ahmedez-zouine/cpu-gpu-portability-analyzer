@@ -90,4 +90,16 @@ Open `notebook.ipynb` in JupyterLab, VS Code, or Colab and run all cells to view
 | MPI strong efficiency | $T(1) / (P \cdot T(P))$ | `campaign_audit.py` |
 | MPI weak efficiency | $T(1) / T(P)$ (fixed work per rank) | `campaign_audit.py` |
 
-See [ABOUT.md](ABOUT.md) for schema validation details, missing-data rules, and edge cases.
+## Input rules and outputs
+
+### Timing tables (`analysis.py`)
+- Accepts UTF-8 `CSV`, `TSV`, `JSON`, `JSONL`, or `NDJSON`.
+- Long tables use one row per timed attempt and auto-map `implementation`, `programming_model` (optional), `kernel`, `device`, `problem_size`, `precision` (or `--fixed-precision`), `runtime_ms` (`--unit s|ms|us|ns`), `status` (optional), `repeat` (optional), and `workload` (optional). Wide tables use `implementation_kernel_unit` columns (such as `AoS_Jacobi_ms`) along with `--wide-device` and `--wide-precision`.
+- Every `ok` row must have a positive runtime (`> 0`). Never encode crashes or missing runs as `0`. Explicit `failed`, `error`, `timeout`, `oom`, and `unsupported` rows score `0%` efficiency. Blank, `NA`, `missing`, and `not_run` cells are treated as unknown (`strict` leaves affected scores undefined, `zero` sets them to `0%`, and `available` skips them).
+- Writes `ranking.csv`, `device_efficiency.csv`, `workload_measurements.csv`, and `results.json` (plus SVG charts with `--svg`).
+
+### Campaign records (`campaign_audit.py`)
+- Checks each record against `schema/results.schema.json` and `schema/campaign_config.json`.
+- Verifies that `case_id` matches the 20-character SHA-256 hash of `case`, rejects duplicate `(case_id, block_id, replicate_index, hardware_sha256)` entries, checks numerical accuracy (`reference_precision_bits >= 53`, or `>= 64` for `fp64`, and `max_scaled_error <= 1`), and requires 20 ordered samples (`0..19`) per `ok` process where `elapsed_seconds` equals the maximum across MPI ranks.
+- Aggregates `samples -> process medians -> SLURM block_id medians` (`ms/invocation`) and resamples blocks (`10,000` draws) for 95% intervals. Ratios against native baselines and $P=1$ MPI runs require `--attest-equivalence` (with optional `--paired` block matching).
+- Writes `import_report.json`, `filtered_processes.csv`, `comparison_cells.csv`, and `scaling_curves.csv` (plus `campaign_scaling.svg` with `--svg`).
