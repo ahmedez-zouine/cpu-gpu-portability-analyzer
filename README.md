@@ -15,21 +15,39 @@ This repository contains two Python command-line scripts (plus a Jupyter noteboo
 ## Sample figures
 
 ### Figure 1: Portability across CPUs and GPUs
-[![Figure 1: Cross-Architecture Performance Portability Overview](figures/fig1_portability_overview.svg)](figures/fig1_portability_overview.pdf)
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/archsys-solvers/cpu-gpu-portability-analyzer@main/figures/fig1_portability_overview.pdf#view=FitH">
+    <img src="figures/fig1_portability_overview.svg" width="100%" alt="Figure 1: Cross-Architecture Performance Portability Overview" />
+  </a>
+  <br />
+  <sub>Click figure to open full-width vector PDF (<a href="figures/fig1_portability_overview.pdf">repo PDF</a>)</sub>
+</p>
 
 - `Fig. 1-1` (panel a): Sorts each model's efficiency from its best chip ($k=1$) to its fourth chip ($k=4$). `Kokkos` and `RAJA` stay above the 90% line across all four chips. `OpenMP` and `CUDA` drop to 0% as soon as $k$ goes past the chips they support.
 - `Fig. 1-2` (panel b): Shows geometric-mean efficiency on each chip across 16 matched workloads (`EPYC 9654`, `Xeon Max`, `MI300X`, and `H100 SXM5`). Unsupported hardware (`UNSUP`), crashed runs (`FAIL` from `fp64` out-of-memory or timeouts), and uncollected runs (the hatched `NA` cell for `SYCL` on `MI300X`) are labeled separately so they do not get mixed up.
 - `Fig. 1-3` (panel c): Compares three ways of scoring the same dataset. Under strict rules on all four chips, `Kokkos` (92.5%) and `RAJA` (90.5%) lead, while `SYCL` is left undefined because two `MI300X` tests were not run. Using the available-case rule gives `SYCL` 90.1% across its 62 completed tests. Filtering to GPUs only at `fp32` moves `Triton` from 0% to first place at 100.0%.
 
 ### Figure 2: Baseline checks and multi-node MPI scaling
-[![Figure 2: Campaign Qualification and MPI Scaling](figures/fig2_campaign_mpi_scaling.svg)](figures/fig2_campaign_mpi_scaling.pdf)
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/archsys-solvers/cpu-gpu-portability-analyzer@main/figures/fig2_campaign_mpi_scaling.pdf#view=FitH">
+    <img src="figures/fig2_campaign_mpi_scaling.svg" width="100%" alt="Figure 2: Campaign Qualification and MPI Scaling" />
+  </a>
+  <br />
+  <sub>Click figure to open full-width vector PDF (<a href="figures/fig2_campaign_mpi_scaling.pdf">repo PDF</a>)</sub>
+</p>
 
 - `Fig. 2-1` (panel a): Compares portable builds (`kokkos`, `raja`, `sycl`, `omp_target`) against `native_cuda` on an H100 $256^3$ stencil across 5 paired SLURM blocks (10,000 bootstrap draws). `kokkos` ($0.927\times$), `raja` ($0.895\times$), and `sycl` ($0.861\times$) all clear the $0.80\times$ floor, while `omp_target` is recorded as an out-of-memory (`OOM`) failure instead of being dropped.
 - `Fig. 2-2` (panel b): Follows `Kokkos` 3D stencil (`512x256^2`) strong scaling from 1 GPU up to 2, 4, and 8 H100 nodes over GPU-aware MPI. It reaches $1.91\times$, $3.62\times$, and $6.77\times$ speedup compared against ideal linear scaling ($S = P$).
 - `Fig. 2-3` (panel c): Plots parallel efficiency from 1 to 8 MPI ranks. Strong scaling on H100 GPUs holds at 84.6% at $P=8$, and weak scaling on `EPYC 9654` CPUs (27-point `SpMV` with fixed work per rank) holds at 87.2% at $P=8$. Both stay above the 80% target line.
 
 ### Figure 3: Run spread, PCIe transfer cost, and model profiles
-[![Figure 3: Cohort Efficiency Dispersion, PCIe Transfer Cliff, and Archetype Envelopes](figures/fig3_tradeoff_radar_distributions.svg)](figures/fig3_tradeoff_radar_distributions.pdf)
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/archsys-solvers/cpu-gpu-portability-analyzer@main/figures/fig3_tradeoff_radar_distributions.pdf#view=FitH">
+    <img src="figures/fig3_tradeoff_radar_distributions.svg" width="100%" alt="Figure 3: Cohort Efficiency Dispersion, PCIe Transfer Cliff, and Archetype Envelopes" />
+  </a>
+  <br />
+  <sub>Click figure to open full-width vector PDF (<a href="figures/fig3_tradeoff_radar_distributions.pdf">repo PDF</a>)</sub>
+</p>
 
 - `Fig. 3-1` (panel a): Plots boxplots and individual points for every completed workload ($n=64$ for `Kokkos` and `RAJA`, $n=62$ for `SYCL`, $n=30$ for `Triton`, $n=32$ for `OpenMP`, and $n=16$ for `CUDA`) so you can see the full spread behind the average score.
 - `Fig. 3-2` (panel b): Shows `Kokkos` GPU speedup over a 96-core `EPYC 9654` CPU at $N = 16\text{M}$ (`fp64`). When host-to-device copies are included in the timer, PCIe bandwidth limits GPU speedup to $4.0\times$ to $4.7\times$. When data stays in GPU HBM memory, speedup jumps to $11.5\times$ to $13.9\times$ across `StreamTriad`, `Stencil3D`, and `GEMM`.
