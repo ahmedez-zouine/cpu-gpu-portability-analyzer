@@ -118,7 +118,7 @@ class ToolkitTests(unittest.TestCase):
             )
             self.assertNotIn("error", jl_res)
             self.assertTrue(any("duplicate" in w.lower() for w in jl_res["warnings"]))
-            self.assertTrue(any("partial missing" in w.lower() for w in jl_res["warnings"]))
+            self.assertTrue(any("explicit missing" in w.lower() for w in jl_res["warnings"]))
 
             # 3. Wide table reshaping
             wide_csv = os.path.join(tmp, "wide.csv")
@@ -201,6 +201,33 @@ class ToolkitTests(unittest.TestCase):
             self.assertEqual(mix_rep["submitted"], 5)
             self.assertEqual(mix_rep["accepted"], 1)
             self.assertEqual(mix_rep["rejected"], 4)
+
+            # Schema and semantic boundary checks
+            bad_fields = copy.deepcopy(first_rec)
+            bad_fields["schema_version"] = "0.9"
+            bad_fields["campaign_id"] = "other"
+            bad_fields["replicate_index"] = 99
+            bad_fields["started_at_utc"] = "not-a-date"
+            bad_fields["reason"] = "unexpected"
+            bad_fields["setup_seconds"] = -1.0
+            bad_fields["samples"] = [{"sample_index": 99, "inner_iterations": 0, "elapsed_seconds": 0, "per_rank_elapsed_seconds": [], "output_check_passed": False}]
+            bad_fields["provenance"]["binary_sha256"] = "bad"
+            bad_fields["provenance"]["source_commit"] = ""
+            bad_fields["execution"]["ranks"] = 0
+            bad_fields["execution"]["communication_mode"] = "bad"
+            bad_fields["execution"]["transfer_policy"] = "bad"
+            bad_fields["execution"]["clock"] = "bad"
+            bad_fields["correctness"]["pre_passed"] = False
+            bad_fields["correctness"]["reference_precision_bits"] = 32
+            bad_fields["correctness"]["max_scaled_error"] = 2.0
+            bad_fields["warmup"]["invocations"] = -1
+            bad_fields["work"]["global_elements"] = 0
+            self.assertTrue(len(campaign_audit.validate_schema_record(bad_fields)) > 0)
+
+            bad_non_ok = copy.deepcopy(first_rec)
+            bad_non_ok["status"] = "failed"
+            bad_non_ok["reason"] = ""
+            self.assertTrue(len(campaign_audit.validate_schema_record(bad_non_ok)) >= 2)
 
     def test_inprocess_cli_entrypoints_and_schemas(self):
         for schema_name in ("campaign_config.json", "results.schema.json"):
